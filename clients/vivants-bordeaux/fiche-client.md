@@ -24,7 +24,6 @@
 - Capacité : [À COMPLÉTER] couverts ; dîner du mardi au vendredi (lundi selon Cylex, fermé selon Michelin), 19 h 30 à 21 h 30 ; soirs creux : [À COMPLÉTER]
 - Clients existants joignables : [À COMPLÉTER]
 - Couverts par table : [À COMPLÉTER] (hypothèse de travail : 2) ; no-shows par mois : [À COMPLÉTER] ; fermetures déc.-fév. : [À COMPLÉTER]
-- Seuil de go proposé : 8 tables libres par semaine [À VALIDER]
 
 ## Concurrents du quartier
 | Nom | Note | Avis | Atout visible |
@@ -35,7 +34,7 @@
 
 ## Offre et contrat
 - Statut : prospect
-- Pilote : proposition préparée le 2026-11-18 (`2026-11-18_stratege_proposition-pilote.md`), non envoyée. Hypothèses : 590 € HT, 0 € de pub par défaut, preuve par registre + formulaire tracé. [À VALIDER]
+- Offre : ancienne proposition de pilote garanti archivée (`archives/offre-garantie/`) ; à reprendre avec l'offre A (Diagnostic offert, Audit 129 €, Starter 179 €)
 - Canaux traçables : outil de génération prêt (`outils/tracage/`), liens non générés faute d'URL de base et de J1 ; prévus (gbp_reserver, site_bouton, gbp_post, email_reactivation si fichier, gads en option, instagram_bio)
 - Abonnement : aucun
 

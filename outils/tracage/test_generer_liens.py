@@ -28,7 +28,7 @@ class TestPlan(unittest.TestCase):
             q = parse_qs(urlsplit(l["lien"]).query)
             self.assertEqual(q["utm_source"], [l["canal"]])
             self.assertEqual(len(q["utm_medium"]), 1)
-            self.assertEqual(q["utm_campaign"], ["pilote_vivants-bordeaux_202612"])
+            self.assertEqual(q["utm_campaign"], ["emb_vivants-bordeaux_202612"])
 
     def test_codes_uniques_et_prefixes(self):
         codes = [l["code"] for l in self.plan]

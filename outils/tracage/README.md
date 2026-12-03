@@ -1,6 +1,6 @@
-# Traçage des pilotes
+# Traçage des réservations
 
-Outils pour rattacher chaque réservation d'un pilote garanti à un canal que nous avons créé (Annexe 1 des CGV, art. 2). Tout se fait en local : rien n'est mis en ligne, aucun service externe n'est appelé.
+Outils pour rattacher chaque réservation à un canal que nous avons créé, et la montrer dans le rapport mensuel (preuve de valeur, sans garantie). Tout se fait en local : rien n'est mis en ligne, aucun service externe n'est appelé.
 
 > **Règle : une réservation sans canal tracé ne compte pas.** Pas de lien UTM reconnu, pas de code cité, pas de demande de formulaire avec `canal` renseigné : la ligne va dans le registre en « exclue », motif « sans canal tracé ». Même si le client dit « je vous ai trouvés sur Google ».
 
@@ -28,7 +28,7 @@ python3 generer_liens.py vivants-bordeaux "https://[À COMPLÉTER : URL de rése
 
 Sortie : `plan-tracage_<client>_<AAAAMM>.csv`, séparateur `;`, colonnes `canal ; lien ; code ; ou_placer ; preuve_attendue ; test_avant_j1`.
 
-Convention : `utm_source=<canal>&utm_medium=<type>&utm_campaign=pilote_<client>_<AAAAMM>`.
+Convention : `utm_source=<canal>&utm_medium=<type>&utm_campaign=emb_<client>_<AAAAMM>`.
 
 ## Où placer chaque lien
 

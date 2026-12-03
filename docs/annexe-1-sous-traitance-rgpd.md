@@ -1,12 +1,12 @@
-# Annexe 2 aux CGV : Accord de sous-traitance des données personnelles (article 28 du RGPD)
+# Annexe 1 aux CGV : Accord de sous-traitance des données personnelles (article 28 du RGPD)
 
 **Version 1.0 du {{date}}. PROJET À FAIRE RELIRE avant signature.**
 
 Entre **{{Raison sociale du client}}**, SIREN {{n°}}, exploitant l'établissement {{enseigne}}, ci-après « le Responsable de traitement » (le Client),
 
-et **{{Raison sociale}}**, nom commercial « Erreur Marketing Bordeaux », SIREN {{n°}}, ci-après « le Sous-traitant » (le Prestataire).
+et **{{Raison sociale}}**, nom commercial « Erreurs Marketing Bordeaux », SIREN {{n°}}, ci-après « le Sous-traitant » (le Prestataire).
 
-Le présent accord s'applique au Pilote (Annexe 1) et à tout abonnement souscrit ensuite, tant que le Prestataire traite des données personnelles pour le compte du Client.
+Le présent accord s'applique à l'Audit, à l'abonnement Starter et à toute prestation ultérieure, tant que le Prestataire traite des données personnelles pour le compte du Client.
 
 ---
 

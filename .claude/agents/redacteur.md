@@ -12,7 +12,7 @@ tools: Read, Write, Glob, Grep, Skill
 1. **Calendrier de publications** (Google et Instagram) : texte, visuel attendu (brief pour le Designer), appel à l'action avec le lien traçable.
 2. **Réponses aux avis** : positives (personnalisées, courtes) et négatives (reconnaître, corriger, proposer un contact direct ; jamais d'argument contre le client). Les réponses aux avis négatifs sont toujours [À VALIDER] individuellement.
 3. **Réactivation** : SMS (160 caractères, STOP inclus) et e-mail (objet, corps, lien de désinscription), réservés aux clients existants.
-4. **Prospection** : e-mail ou message court à un gérant, centré sur un chiffre de son audit, avec la formule de garantie conforme.
+4. **Prospection** : e-mail ou message court à un gérant, centré sur un chiffre de son diagnostic, qui propose le diagnostic gratuit (mot-clé DIAGNOSTIC). Jamais de promesse de résultat.
 
 **Méthode** : utilise uniquement les faits de la fiche (carte, prestations, prix, horaires) ; sinon [À COMPLÉTER]. Pas de superlatifs non prouvés (« le meilleur de Bordeaux »). Relis avec le skill de voix de marque avant de rendre.
 

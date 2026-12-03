@@ -121,7 +121,7 @@
 <script>
 (function () {
   "use strict";
-  // Canaux autorisés : en-tête de outils/registre-reservations-pilote.csv.
+  // Canaux autorisés : en-tête de outils/registre-reservations.csv.
   var CANAUX = ["gbp_reserver", "gbp_post", "instagram_bio", "site_bouton",
                 "email_reactivation", "sms_reactivation", "gads", "meta_ads"];
   var params = new URLSearchParams(window.location.search);
@@ -133,8 +133,8 @@
   document.getElementById("utm_source").value = source;
   document.getElementById("utm_medium").value = medium;
   document.getElementById("utm_campaign").value = campagne;
-  // canal = source|medium|campagne si la source est un canal du pilote, sinon "sans_canal"
-  // (une réservation sans canal tracé ne compte pas pour la garantie).
+  // canal = source|medium|campagne si la source est un canal du registre, sinon "sans_canal"
+  // (une réservation sans canal tracé n'est pas comptée dans le rapport).
   document.getElementById("canal").value =
     CANAUX.indexOf(source) >= 0 ? [source, medium, campagne].join("|") : "sans_canal";
 

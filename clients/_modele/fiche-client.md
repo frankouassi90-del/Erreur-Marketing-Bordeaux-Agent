@@ -3,10 +3,10 @@
 *Mémoire partagée de l'équipe. Mise à jour par la session principale après chaque étape. Aucune donnée personnelle de client final ici.*
 
 ## Identité
-- Type : {{restaurant / salon de coiffure}}
+- Type : {{restaurant / pizzeria / barbier / salon de coiffure}}
 - Adresse et quartier : {{...}}
 - Gérant (interlocuteur) : {{prénom, rôle}}
-- Salariés : {{nombre}} (5 ou moins : joindre l'Annexe 3 si signature sur place)
+- Salariés : {{nombre}} (5 ou moins : joindre l'Annexe 2 (rétractation) si signature sur place)
 - SIREN : {{...}}
 
 ## Situation en ligne (audit du {{date}})
@@ -26,10 +26,10 @@
 | {{...}} | | | |
 
 ## Offre et contrat
-- Statut : {{prospect / pilote en cours / abonné / perdu}}
-- Pilote : J1 = {{date}}, objectif {{10}}, honoraires {{€ HT}}, budget pub client {{€}}
+- Statut : {{prospect / diagnostic envoyé / audit vendu / abonné Starter / perdu}}
+- Diagnostic : {{date d'envoi}} ; Audit : {{date, 129 €}}
 - Canaux traçables : {{liens UTM, code promo, numéro de suivi}}
-- Abonnement : {{Essentiel / Croissance}}, {{€ HT/mois}}, fin d'engagement {{date}}
+- Abonnement : {{Starter 179 €/mois / suivi sur devis}}, fin d'engagement {{date}}
 
 ## Charte et ton
 - Mots à utiliser : {{...}}

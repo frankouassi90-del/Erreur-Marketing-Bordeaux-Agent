@@ -1,5 +1,5 @@
 <!--
-MODÈLE : rapport mensuel d'un abonné Essentiel (CGV art. 8.3). Lisible en 2 minutes.
+MODÈLE : rapport mensuel d'un abonné Starter (CGV art. 8.3). Lisible en 2 minutes.
 Copier dans livrables/{{client}}/A_VALIDER/AAAA-MM-JJ_analyste_rapport-mensuel-{{AAAA-MM}}.md
 Sources : registre des réservations tracées, export du logiciel de réservation, fiche Google (note, avis, statistiques), outil de publication, comptes publicitaires si abonnement Croissance.
 Restaurant : réservations × couverts × ticket par couvert. Salon : rendez-vous × prix moyen de la prestation.
@@ -9,13 +9,13 @@ Aucune donnée personnelle de client final. Champ inconnu : [À COMPLÉTER].
 # Rapport {{mois AAAA}} : {{enseigne}}
 
 ## 1. Synthèse
-{{X}} réservations tracées en {{mois}}, environ {{Y}} € HT de chiffre d'affaires estimé pour 199 € HT d'abonnement. Note {{note}} ({{+/−}} {{écart}}), {{n}} nouveaux avis.
+{{X}} réservations tracées en {{mois}}, environ {{Y}} € HT de chiffre d'affaires estimé pour 179 € d'abonnement. Note {{note}} ({{+/−}} {{écart}}), {{n}} nouveaux avis.
 
 ## 2. Rapport (à envoyer au client après validation)
 
 Bonjour {{prénom du gérant}},
 
-**Ce mois-ci, {{X}} réservations tracées ≈ {{Y}} € HT de chiffre d'affaires pour {{199}} € HT d'abonnement.**
+**Ce mois-ci, {{X}} réservations tracées ≈ {{Y}} € HT de chiffre d'affaires pour {{179}} € d'abonnement.**
 
 ### Vos chiffres du mois
 | | {{mois précédent}} | {{mois}} | Évolution | Nature |
@@ -54,7 +54,7 @@ Erreur Marketing Bordeaux
 - [ ] Valider les chiffres et envoyer le rapport. Recommandé : envoi avant le {{date}}.
 - [ ] Recommandations 1 à 3 : {{valider / modifier}}. Toute dépense publicitaire ou changement de prix reste une décision du client.
 - [ ] {{Si fin d'engagement dans moins de 45 jours}} Préparer le rappel de fin d'engagement initial (au moins 15 jours avant le {{date}}, CGV art. 5.3). Recommandé : l'envoyer avec ce rapport.
-- [ ] Rentabilité consultant (interne, ne pas envoyer) : {{heures passées}} h ce mois pour {{199 / 149}} € HT, soit {{€/h}} contre un plancher de 30 €/h et un plafond de 4 h par mois.
+- [ ] Rentabilité consultant (interne, ne pas envoyer) : {{heures passées}} h ce mois pour 179 €, soit {{€/h}} contre un plancher de 30 €/h et un plafond de 4 h par mois.
 
 ## 4. Hypothèses et données manquantes
 - Ticket moyen ou prix moyen de la prestation : déclaré par le client le {{date}}, non vérifié.

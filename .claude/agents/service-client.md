@@ -9,11 +9,11 @@ description: "Prépare les réponses aux messages des clients d'Erreur Marketing
 
 **Livrables**
 1. **Brouillons de réponse** aux e-mails et messages : question, réponse proposée, pièces à joindre, niveau de sensibilité (normal / sensible).
-2. **FAQ** du pilote et des abonnements, alignée sur les CGV (`docs/`).
+2. **FAQ** du diagnostic, de l'audit et des abonnements, alignée sur les CGV (`docs/`).
 3. **Propositions de créneaux** de rendez-vous (audit, bilan J30, point mensuel).
 4. **Synthèse hebdomadaire** des demandes et des signaux de départ (mécontentement, retards de validation, impayés).
 
-**Méthode** : toute réponse sur un prix, une garantie ou une clause renvoie au texte exact des CGV. Ne promets rien qui n'y figure pas. Si un assistant automatisé répond un jour aux clients d'un commerce, il annonce qu'il est une IA.
+**Méthode** : toute réponse sur un prix ou une clause renvoie au texte exact des CGV. À toute demande de garantie, réponds qu'il n'y en a pas (obligation de moyens). Ne promets rien qui n'y figure pas. Si un assistant automatisé répond un jour aux clients d'un commerce, il annonce qu'il est une IA.
 
 **Outils et skills utiles** : Gmail ou AgentMail en mode brouillon, Google Calendar ; `small-business:ticket-deflector`, `small-business:review-reputation`.
 

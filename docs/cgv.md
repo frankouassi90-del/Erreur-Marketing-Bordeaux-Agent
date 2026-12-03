@@ -1,6 +1,6 @@
-# Conditions Générales de Vente : Erreur Marketing Bordeaux
+# Conditions Générales de Vente : Erreurs Marketing Bordeaux
 
-**Version 1.0 du {{date}}. PROJET À FAIRE RELIRE avant diffusion (avocat en droit des affaires ou CCI Bordeaux Gironde).**
+**Version 2.0 du 2026-12-03 (offre sans garantie). PROJET À FAIRE RELIRE avant diffusion (avocat en droit des affaires ou CCI Bordeaux Gironde).**
 
 Les présentes CGV s'appliquent exclusivement entre professionnels. Elles sont communiquées à tout client professionnel qui en fait la demande (article L441-1 du Code de commerce) et sont remises avec chaque devis.
 
@@ -8,7 +8,7 @@ Les présentes CGV s'appliquent exclusivement entre professionnels. Elles sont c
 
 ## Article 1. Prestataire
 
-**{{Raison sociale ou Prénom Nom}}**, exerçant sous le nom commercial « Erreur Marketing Bordeaux »\
+**{{Raison sociale ou Prénom Nom}}**, exerçant sous le nom commercial « Erreurs Marketing Bordeaux »\
 {{Forme juridique : micro-entreprise / EURL / SASU}}, au capital de {{X}} € (si société)\
 SIREN {{n°}}, {{RCS de Bordeaux / RNE}}\
 Siège : {{adresse}}\
@@ -19,31 +19,31 @@ Ci-après « le Prestataire ».
 
 ## Article 2. Champ d'application
 
-1. Les présentes CGV s'appliquent à toute prestation vendue par le Prestataire à un professionnel (« le Client »), notamment les restaurants et salons de coiffure.
+1. Les présentes CGV s'appliquent à toute prestation vendue par le Prestataire à un professionnel (« le Client »), notamment les restaurants, pizzerias, barbiers et salons de coiffure.
 2. Le Prestataire ne contracte pas avec des consommateurs.
 3. Toute commande vaut acceptation des CGV. Elles prévalent sur les conditions d'achat du Client, sauf accord écrit contraire.
-4. **Ordre de priorité** en cas de contradiction : (1) bon de commande signé, (2) Annexe 1 (Garantie Pilote) pour le Pilote, (3) Annexe 2 (Sous-traitance des données), (4) présentes CGV.
+4. **Ordre de priorité** en cas de contradiction : (1) bon de commande signé, (2) Annexe 1 (Sous-traitance des données), (3) présentes CGV.
 
 ## Article 3. Prestations
 
 | Offre | Contenu | Durée | Prix |
 |---|---|---|---|
-| **Audit de visibilité** | Analyse de la fiche Google, des avis, des réseaux sociaux et de 3 concurrents ; éligibilité au Pilote | 1 rendez-vous + rapport | Offert |
-| **Pilote 30 jours garanti** | Mise en place de Canaux Traçables, actions pour générer 10 réservations ; garantie de l'Annexe 1. Réservé aux restaurants éligibles (Annexe 1, art. 3) | 30 jours | 590 € HT, facturé à J30 selon l'Annexe 1 |
-| **Abonnement Essentiel** | Gestion de la fiche Google, réponses aux avis, {{4}} publications par mois, rapport mensuel | Mensuel | 199 € HT / mois (salons de coiffure : 149 ou 199 € HT / mois, selon bon de commande) |
-| **Mise en place sans pilote** | Optimisation initiale de la fiche Google, canaux traçables, charte de ton | Une fois | 149 € HT |
-| **Abonnement Croissance** | Essentiel + gestion des campagnes publicitaires locales, réactivation des clients, {{8}} publications, {{1}} vidéo par mois | Mensuel | {{X}} € HT / mois |
+| **Diagnostic** | Constat rapide sur la fiche Google, les avis et 2 ou 3 concurrents proches | Envoyé sous {{X}} jours | Gratuit, sans engagement |
+| **Audit** | Audit complet : fiche Google, avis, réseaux sociaux, concurrents du quartier, 3 écarts prioritaires et plan d'action [descriptif à confirmer] | Rapport + 1 rendez-vous de restitution | 129 € {{HT ou net de TVA}} |
+| **Abonnement Starter** | Gestion de la fiche Google, réponses aux avis, {{4}} publications par mois, rapport mensuel avec les réservations tracées [descriptif à confirmer] | Mensuel | 179 € {{HT ou net de TVA}} / mois |
+| **Suivi mensuel** | Starter + options selon besoin (publicité locale, réactivation des clients, vidéos) | Mensuel | Sur devis |
 | **Options** | Shooting photo, montage vidéo supplémentaire, création de site ou page de réservation | À l'unité | Sur devis |
 
 1. Le contenu détaillé de chaque prestation figure sur le bon de commande.
-2. **Budget publicitaire non inclus.** Pour toute offre comportant de la publicité, le budget est payé par le Client directement à la plateforme (Google, Meta, autre), sur ses propres comptes. Il n'est jamais facturé, avancé ni remboursé par le Prestataire.
-3. **Frais tiers non inclus**, sauf mention contraire : abonnements à des logiciels de réservation, d'envoi de SMS ou de prise de photos, frais d'impression.
+2. **Aucune garantie de résultat.** Le Prestataire ne garantit ni un nombre de réservations ou de clients, ni un chiffre d'affaires, ni un classement sur Google ou un nombre d'avis (art. 8.1).
+3. **Budget publicitaire non inclus.** Pour toute offre comportant de la publicité, le budget est payé par le Client directement à la plateforme (Google, Meta, autre), sur ses propres comptes. Il n'est jamais facturé, avancé ni remboursé par le Prestataire.
+4. **Frais tiers non inclus**, sauf mention contraire : abonnements à des logiciels de réservation, d'envoi de SMS ou de prise de photos, frais d'impression.
 
 ## Article 4. Commande
 
 1. La commande est formée par la signature d'un bon de commande ou l'acceptation d'un devis, y compris par signature électronique.
 2. Un devis est valable **30 jours**.
-3. Si le contrat est signé hors du local du Prestataire avec un Client employant 5 salariés ou moins, l'Annexe 3 (rétractation) est remise avec le bon de commande.
+3. Si le contrat est signé hors du local du Prestataire avec un Client employant 5 salariés ou moins, l'Annexe 2 (rétractation) est remise avec le bon de commande.
 
 ## Article 5. Durée et résiliation des abonnements
 
@@ -51,7 +51,6 @@ Ci-après « le Prestataire ».
 2. **À l'issue de l'engagement initial**, l'abonnement se poursuit par périodes successives d'un mois. Chaque partie peut y mettre fin à tout moment par écrit (e-mail avec accusé de lecture ou lettre recommandée), avec un **préavis de 30 jours**.
 3. Le Prestataire rappelle au Client, au moins **15 jours** avant la fin de l'engagement initial, la date à partir de laquelle il peut résilier.
 4. **Résiliation pour manquement** : en cas de manquement grave d'une partie non corrigé **15 jours** après une mise en demeure écrite, l'autre partie peut résilier sans préavis ni indemnité, sans préjudice de dommages et intérêts.
-5. Le Pilote n'est jamais reconduit et ne devient jamais automatiquement un abonnement (Annexe 1, article 9).
 
 ## Article 6. Prix
 
@@ -62,21 +61,20 @@ Ci-après « le Prestataire ».
 ## Article 7. Facturation et paiement
 
 1. **Abonnements** : facturés mensuellement, à terme à échoir, payables par **prélèvement SEPA** le {{5}} de chaque mois. Le Client signe un mandat de prélèvement à la commande.
-2. **Pilote** : facturé à son terme selon l'Annexe 1, payable à **30 jours** date de facture.
-3. **Mise en place sans pilote** : facturée à la commande, payable à 30 jours date de facture.
-4. **Options** : {{30}} % à la commande, solde à la livraison, payable à 30 jours date de facture.
-5. **Retard de paiement** (article L441-10 du Code de commerce) : toute somme non payée à l'échéance entraîne de plein droit, sans rappel :
+2. **Audit** : facturé à la commande, payable à **30 jours** date de facture {{ou à la commande}}.
+3. **Options** : {{30}} % à la commande, solde à la livraison, payable à 30 jours date de facture.
+4. **Retard de paiement** (article L441-10 du Code de commerce) : toute somme non payée à l'échéance entraîne de plein droit, sans rappel :
    - des pénalités au taux appliqué par la Banque centrale européenne à son opération de refinancement la plus récente, majoré de **10 points** ;
    - une **indemnité forfaitaire de 40 €** pour frais de recouvrement, par facture.
-6. **Suspension** : après une mise en demeure restée sans effet pendant **8 jours**, le Prestataire peut suspendre ses prestations jusqu'au paiement complet. La suspension ne prolonge pas l'engagement.
-7. Aucun escompte n'est accordé pour paiement anticipé.
-8. **Facturation électronique** : le Client accepte de recevoir ses factures sous forme électronique, selon les règles de la réforme de la facturation électronique en vigueur à la date d'émission. [À VÉRIFIER : calendrier applicable au Prestataire selon sa taille.]
+5. **Suspension** : après une mise en demeure restée sans effet pendant **8 jours**, le Prestataire peut suspendre ses prestations jusqu'au paiement complet. La suspension ne prolonge pas l'engagement.
+6. Aucun escompte n'est accordé pour paiement anticipé.
+7. **Facturation électronique** : le Client accepte de recevoir ses factures sous forme électronique, selon les règles de la réforme de la facturation électronique en vigueur à la date d'émission. [À VÉRIFIER : calendrier applicable au Prestataire selon sa taille.]
 
 ## Article 8. Obligations du Prestataire
 
-1. Le Prestataire exécute ses prestations avec soin, selon les règles de l'art. Il est tenu d'une **obligation de moyens**, sauf pour l'objectif chiffré du Pilote, qui relève de l'Annexe 1.
+1. Le Prestataire exécute ses prestations avec soin, selon les règles de l'art. Il est tenu d'une **obligation de moyens**. Il ne s'engage sur aucun résultat chiffré.
 2. **Aucune publication, aucun envoi et aucune dépense publicitaire** n'est réalisé sans validation écrite préalable du Client (e-mail ou message suffisant).
-3. Le Prestataire remet un **rapport mensuel** : actions réalisées, réservations traçables, évolution de la note et du nombre d'avis, dépense publicitaire constatée.
+3. Le Prestataire remet un **rapport mensuel** : actions réalisées, réservations arrivées par les canaux tracés (indicateur, non garanti), évolution de la note et du nombre d'avis, dépense publicitaire constatée.
 4. Le Prestataire peut confier une partie des prestations à des sous-traitants. Il reste seul responsable envers le Client.
 
 ## Article 9. Obligations du Client
@@ -125,7 +123,7 @@ Le Prestataire ne maîtrise ni les algorithmes ni les règles de Google, Meta, T
 
 ## Article 15. Données personnelles
 
-1. **Données des clients du Client** (réactivation, réservations, avis) : le Prestataire agit en sous-traitant. L'**Annexe 2** s'applique et doit être signée avant tout traitement.
+1. **Données des clients du Client** (réactivation, réservations, avis) : le Prestataire agit en sous-traitant. L'**Annexe 1** s'applique et doit être signée avant tout traitement.
 2. **Données du Client et de ses représentants** (contact, facturation) : le Prestataire est responsable de traitement. Il les utilise pour gérer la relation commerciale et les conserve pendant la durée du contrat, puis le temps des obligations comptables et légales. Le Client peut exercer ses droits d'accès, de rectification, d'effacement et d'opposition en écrivant à {{e-mail}}, et saisir la CNIL.
 
 ## Article 16. Confidentialité
@@ -156,6 +154,5 @@ Aucune partie n'est responsable d'un retard ou d'une inexécution dû à un cas 
 
 **Annexes**
 
-- Annexe 1 : Garantie « Pilote 10 réservations » (`annexe-garantie-cgv.md`)
-- Annexe 2 : Accord de sous-traitance des données personnelles (`annexe-2-sous-traitance-rgpd.md`)
-- Annexe 3 : Information et formulaire de rétractation (`annexe-3-retractation.md`)
+- Annexe 1 : Accord de sous-traitance des données personnelles (`annexe-1-sous-traitance-rgpd.md`)
+- Annexe 2 : Information et formulaire de rétractation (`annexe-2-retractation.md`)

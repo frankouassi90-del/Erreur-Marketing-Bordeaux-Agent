@@ -10,7 +10,7 @@
 - Ouvert depuis : 2002 (Mappy, PagesJaunes)
 - Téléphone standard : 05 56 96 40 89 (annuaires) [À VÉRIFIER]
 - Gérant (interlocuteur) : [À COMPLÉTER]
-- Salariés : [À COMPLÉTER] (5 ou moins : joindre l'Annexe 3 si signature sur place)
+- Salariés : [À COMPLÉTER] (5 ou moins : joindre l'Annexe 2 (rétractation) si signature sur place)
 - SIREN : [À COMPLÉTER] (aucune correspondance au RNE sous « L'Essentiel coiffure Bordeaux » : raison sociale probablement différente de l'enseigne)
 
 ## Situation en ligne (audit du 2026-11-18)
@@ -35,7 +35,7 @@
 
 ## Offre et contrat
 - Statut : prospect
-- Pilote : proposition préparée le 2026-11-18 (`2026-11-18_stratege_proposition-pilote.md`), en attente de validation. Hypothèses : 190 € HT, 0 € de pub par défaut, option Meta 150 € TTC à J10. [À VALIDER]
+- Offre : ancienne proposition de pilote garanti archivée (`archives/offre-garantie/`) ; à reprendre avec l'offre A (Diagnostic offert, Audit 129 €, Starter 179 €)
 - Canaux traçables : prévus (UTM gbp_reserver, gbp_post, instagram_bio, réactivation SMS/e-mail, meta_ads en option ; mot-clé téléphone). Aucun en ligne.
 - Abonnement : aucun
 

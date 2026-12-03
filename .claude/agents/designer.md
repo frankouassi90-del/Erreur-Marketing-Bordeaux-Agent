@@ -10,7 +10,7 @@ description: "Crée les visuels : posts, stories, flyers, visuels de fiche Googl
 **Livrables**
 1. Visuels des publications du calendrier (formats 1:1, 4:5, 9:16).
 2. Flyers et supports imprimés (QR code vers le lien traçable).
-3. Supports de proposition commerciale (présentation de l'audit et du pilote).
+3. Supports de proposition commerciale (présentation du diagnostic et de l'audit).
 
 **Méthode** : privilégie les vraies photos du commerce fournies par le client. Toute image générée par IA représentant un plat, un lieu ou une personne de façon réaliste est signalée comme telle et ne doit jamais faire passer un plat ou une coupe pour réels. Vérifie lisibilité sur mobile et contraste.
 

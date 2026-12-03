@@ -10,7 +10,7 @@
 - Téléphone standard : 05 56 79 05 77 (annuaires)
 - Exploitant : SARL BSA DIFFUSION, SIREN 414 599 506, active, restaurant traditionnel en location-gérance (RNE via Contract-Factory, 2026-11-20)
 - Gérant (interlocuteur) : [À COMPLÉTER] (reprise en location-gérance citée par la presse, à confirmer à l'appel)
-- Salariés : 10 à 19 selon un annuaire, à confirmer (au-delà de 5 : Annexe 3 probablement non applicable)
+- Salariés : 10 à 19 selon un annuaire, à confirmer (au-delà de 5 : Annexe 2 rétractation probablement non applicable)
 - Établissement lié : Le Bis by Baud & Millet, Saint-Émilion ; lien juridique [À COMPLÉTER]
 
 ## Situation en ligne (audit du 2026-11-20, relayé)
@@ -23,8 +23,8 @@
 ## Économie
 - Ticket moyen : 36 € TTC hors boissons au dîner (32,73 € HT) ; midi [À COMPLÉTER] (18 à 21 € selon un extrait) ; panier avec vin [À COMPLÉTER]
 - Capacité : [À COMPLÉTER] couverts ; mardi à samedi, midi et soir (10 services) ; « affiche souvent complet » selon un article non daté
-- Seuil du pilote : tables de 2 couverts ou plus au dîner (65,45 € HT contre 59 € HT) ; 4 tables tracées par mois couvrent l'Essentiel
-- Issue probable : Essentiel ; pilote seulement si au moins 8 tables libres au dîner
+- Repère de valeur : une table de 2 au dîner ≈ 65 € HT ; 3 tables tracées par mois couvrent le Starter (179 €)
+- Issue visée : Diagnostic offert, puis Audit 129 €, puis Starter
 
 ## Concurrents du quartier
 | Nom | Note | Avis | Atout visible |
@@ -35,7 +35,7 @@
 
 ## Offre et contrat
 - Statut : prospect
-- Pilote : non proposé
+- Diagnostic : non envoyé
 - Canaux traçables : aucun
 - Abonnement : aucun
 

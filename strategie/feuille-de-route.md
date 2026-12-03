@@ -1,40 +1,39 @@
-# Feuille de route : du test au premier abonné
+# Feuille de route : du diagnostic au premier abonné Starter
 
-*Version du 2026-11-18. « IA » = l'équipe d'agents ; « Toi » = décision ou action humaine.*
+*Version du 2026-12-03 (offre A). « IA » = l'équipe d'agents ; « Toi » = décision ou action humaine.*
 
-## Phase 0. Verrouiller (semaine 1)
+## Phase 0. Pouvoir vendre (cette semaine)
 | Action | Qui | Statut |
 |---|---|---|
-| Relecture juridique CGV + 3 annexes (7 questions listées) | Toi + juriste/CCI | À faire |
-| Valider prix : pilote 590 € HT, Essentiel 199 € HT, mise en place 149 € HT, plancher 30 €/h | Toi | Fait (2026-11-18) |
-| Remplir les champs `{{...}}` des CGV (identité, statut, TVA, prix) | Toi, puis IA régénère le .docx | À faire |
-| Réparer le connecteur Stripe (SEPA) et choisir l'outil de signature (Yousign) | Toi | À faire |
-| Autoriser google.com, thefork.fr, fr.mappy.com, instagram.com dans le réseau de la session (audits fiables) | Toi (proposition prête à approuver) | Optionnel |
+| Immatriculer la micro-entreprise (SIRET) | Toi | **À faire, bloquant** |
+| Relecture juridique des CGV v2 + 2 annexes + bon de commande (8 questions) | Toi + juriste/CCI | À faire |
+| Remplir les champs `{{...}}` des CGV (identité, TVA) | Toi, puis IA régénère le .docx | À faire |
+| Réparer le connecteur Stripe, choisir Yousign | Toi | À faire |
+| Publier la landing page (mentions légales à rétablir après immatriculation) | Toi | À faire |
+| Importer le reste de la base EMB dans `sources/emb/` | Toi | À faire |
 
-## Phase 1. Prospecter (semaines 1 à 3)
+## Phase 1. Obtenir des diagnostics (semaines 1 à 3)
 | Action | Qui | Statut |
 |---|---|---|
-| Kit de vente : script d'appel, qualification, message de premier contact, objections, relances | IA | Fait (brouillon validé pour test) |
-| Vérifier Vivants sur Google Maps (5 min) puis appeler avec les questions de qualification | Toi | À faire |
-| Liste de 20 restaurants à soirs creux (salons : plus tard) | IA (Chercheur) + vérification par toi | Fait, à vérifier |
-| Fiches d'appel des 6 premiers restaurants | IA (Rédacteur) | Fait |
-| Audits des 5 meilleurs prospects | IA (Chercheur, Stratège) | À lancer |
-| 10 rendez-vous de 20 min | Toi | À faire |
+| Kit de vente et fiches d'appel réécrits pour l'offre A | IA | Fait (2026-12-03), à tester |
+| Vérifier Baud et Millet sur Google Maps puis appeler (diagnostic offert) | Toi | À faire |
+| Appeler les 5 autres restaurants des fiches d'appel | Toi | À faire |
+| DM Instagram déclenché par le mot-clé DIAGNOSTIC (goulot identifié) | IA rédige, toi envoies | Fait (dans le kit), à tester |
+| Produire chaque diagnostic sous 48 h après la demande | IA (Chercheur) + relecture par toi | |
 
-## Phase 2. Livrer le premier pilote (semaines 3 à 8)
+## Phase 2. Vendre l'Audit puis le Starter (semaines 3 à 8)
 | Action | Qui | Statut |
 |---|---|---|
-| Bon de commande (`docs/bon-de-commande.md`) | IA | Fait (projet) |
-| Signature : bon de commande + Annexes 1, 2 (et 3 si signé sur place) | Toi + client | |
-| Mise en place des canaux traçables + registre (`outils/`) | IA (Développeur) + validation | |
-| Production hebdomadaire : avis, publications, réactivation | IA (Rédacteur, Designer) + validation en lot | |
-| Point hebdomadaire de comptage | IA (Analyste) | |
-| Bilan J30 + proposition Essentiel | IA (Analyste, Stratège) + envoi par toi | |
+| Audit 129 € : production et restitution | IA (Chercheur, Stratège) + toi en rendez-vous | |
+| Proposition Starter à la restitution | IA (Stratège) + toi | |
+| Signature : bon de commande + Annexe 1 (et Annexe 2 si signé sur place) | Toi + client | |
+| Mise en place des liens tracés (`outils/tracage/`) | IA (Développeur) + validation | Outil prêt |
+| Rapport mensuel (`outils/modeles/rapport-mensuel-starter.md`) | IA (Analyste) + envoi par toi | Modèle prêt |
 
 ## Phase 3. Industrialiser (à partir de 3 abonnés)
-- Mesurer les heures réelles par client et corriger le chiffrage.
-- Automatiser : rappel de validation hebdomadaire, programmation des publications validées, export mensuel, alerte avis négatif (IA Automatisation, scénarios désactivés jusqu'à ton feu vert).
+- Mesurer les heures réelles par client et corriger `strategie/offre-et-prix.md`.
+- Automatiser : rappel de validation hebdomadaire, programmation des publications validées, export mensuel, alerte avis négatif (scénarios désactivés jusqu'à ton feu vert).
 - Demander l'accès à l'API Google Business Profile.
 
-## Indicateurs à suivre dès le premier prospect
-Rendez-vous obtenus / appels ; pilotes signés / rendez-vous ; objectif atteint / pilotes ; abonnés / pilotes ; heures par client par mois ; churn mensuel.
+## Indicateurs à suivre dès maintenant
+Contacts (appels, DM, visites) ; diagnostics demandés / contacts ; Audits vendus / diagnostics ; Starter / Audits ; heures par client par mois ; churn mensuel. Point de départ (base EMB au 03/12) : environ 8 DM, 0 diagnostic.

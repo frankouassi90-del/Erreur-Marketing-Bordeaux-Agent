@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Génère le plan de traçage d'un pilote : un lien UTM et un code court par canal.
+"""Génère le plan de traçage d'un client : un lien UTM et un code court par canal.
 
 Convention (fiche agent Développeur) :
-    utm_source=<canal>&utm_medium=<type>&utm_campaign=pilote_<client>_<AAAAMM>
+    utm_source=<canal>&utm_medium=<type>&utm_campaign=emb_<client>_<AAAAMM>
 
 Sortie : plan-tracage_<client>_<AAAAMM>.csv (séparateur « ; », comme le registre).
 Bibliothèque standard uniquement. Aucun appel réseau : le script ne teste pas les liens,
@@ -17,7 +17,7 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
-# Canaux de l'en-tête de outils/registre-reservations-pilote.csv (hors mot_cle_telephone,
+# Canaux de l'en-tête de outils/registre-reservations.csv (hors mot_cle_telephone,
 # qui n'est pas un lien). Ordre = ordre de sortie du CSV.
 # canal: (utm_medium, suffixe du code, où placer le lien, preuve attendue)
 CANAUX = {
@@ -124,7 +124,7 @@ def generer_plan(slug, url_base, mois, prefixe=None):
     prefixe = (prefixe or prefixe_par_defaut(slug)).upper()
     if not re.fullmatch(r"[A-Z0-9]{2,6}", prefixe):
         raise ValueError(f"préfixe invalide : {prefixe!r} (2 à 6 lettres ou chiffres)")
-    campagne = f"pilote_{slug}_{mois}"
+    campagne = f"emb_{slug}_{mois}"
     lignes = []
     for canal, (medium, suffixe, ou, preuve) in CANAUX.items():
         lignes.append(
@@ -151,8 +151,8 @@ def main(argv=None):
     p = argparse.ArgumentParser(
         prog="generer_liens.py",
         description=(
-            "Génère le plan de traçage d'un pilote : pour chaque canal du registre, "
-            "un lien avec UTM (utm_campaign=pilote_<client>_<AAAAMM>) et un code court. "
+            "Génère le plan de traçage d'un client : pour chaque canal du registre, "
+            "un lien avec UTM (utm_campaign=emb_<client>_<AAAAMM>) et un code court. "
             "Écrit plan-tracage_<client>_<AAAAMM>.csv. Aucun appel réseau."
         ),
         epilog=(
@@ -162,7 +162,7 @@ def main(argv=None):
     )
     p.add_argument("client", help="slug du client, comme le dossier clients/<client> (ex. vivants-bordeaux)")
     p.add_argument("url_base", help="URL de réservation de base (paramètres existants conservés)")
-    p.add_argument("mois", help="mois du pilote au format AAAAMM (ex. 202612)")
+    p.add_argument("mois", help="mois de démarrage au format AAAAMM (ex. 202612)")
     p.add_argument("--prefixe", help="préfixe des codes (défaut : 3 lettres du slug, ex. VIV)")
     p.add_argument("--sortie", default=".", help="dossier de sortie (défaut : dossier courant)")
     args = p.parse_args(argv)
