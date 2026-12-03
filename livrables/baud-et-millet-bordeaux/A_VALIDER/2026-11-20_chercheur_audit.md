@@ -1,3 +1,5 @@
+> **Note du 2026-12-03 (session principale)** : les constats de cet audit restent valables. Les passages sur le pilote garanti, les 590 € ou l'Essentiel concernent une offre abandonnée. Offre en vigueur : Diagnostic gratuit, Audit 129 €, Starter 179 €/mois, sans garantie (`strategie/offre-et-prix.md`).
+
 # Audit de visibilité : Baud et Millet (19 rue Huguerie, Bordeaux) [À VALIDER]
 
 *Agent : Chercheur. Relevé du 2026-11-20. Brouillon interne, ne pas montrer au prospect avant vérification humaine des chiffres sur Google Maps.*
