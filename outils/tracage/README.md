@@ -56,7 +56,7 @@ Le canal `mot_cle_telephone` du registre n'a pas de lien : il repose sur un mot 
 
 ## Formulaire modèle
 
-`modele-formulaire-reservation.html` s'ouvre directement dans un navigateur (aucune dépendance). Essai local : ouvrir le fichier puis ajouter `?utm_source=gbp_reserver&utm_medium=reservation&utm_campaign=pilote_vivants-bordeaux_202612` à l'adresse.
+`modele-formulaire-reservation.html` s'ouvre directement dans un navigateur (aucune dépendance). Essai local : ouvrir le fichier puis ajouter `?utm_source=gbp_reserver&utm_medium=reservation&utm_campaign=emb_vivants-bordeaux_202612` à l'adresse.
 
 - Champ caché `canal` = `source|medium|campagne` si la source est un canal du registre, sinon `sans_canal`.
 - L'attribut `action` est vide et l'envoi est bloqué : à brancher sur l'outil du restaurant après validation, jamais sur un outil d'IA (prénom et téléphone de clients finaux).
