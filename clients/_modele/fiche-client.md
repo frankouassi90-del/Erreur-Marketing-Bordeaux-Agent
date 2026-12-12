@@ -27,9 +27,9 @@
 
 ## Offre et contrat
 - Statut : {{prospect / diagnostic envoyé / audit vendu / abonné Starter / perdu}}
-- Diagnostic : {{date d'envoi}} ; Audit : {{date, 129 €}}
+- Diagnostic : {{date d'envoi}} ; Audit : {{date, 129 € HT}}
 - Canaux traçables : {{liens UTM, code promo, numéro de suivi}}
-- Abonnement : {{Starter 179 €/mois / suivi sur devis}}, fin d'engagement {{date}}
+- Abonnement : {{Starter 179 € HT/mois / suivi sur devis}}, fin d'engagement {{date}}
 
 ## Charte et ton
 - Mots à utiliser : {{...}}

@@ -9,7 +9,7 @@ Aucune donnée personnelle de client final. Champ inconnu : [À COMPLÉTER].
 # Rapport {{mois AAAA}} : {{enseigne}}
 
 ## 1. Synthèse
-{{X}} réservations tracées en {{mois}}, environ {{Y}} € HT de chiffre d'affaires estimé pour 179 € d'abonnement. Note {{note}} ({{+/−}} {{écart}}), {{n}} nouveaux avis.
+{{X}} réservations tracées en {{mois}}, environ {{Y}} € HT de chiffre d'affaires estimé pour 179 € HT d'abonnement. Note {{note}} ({{+/−}} {{écart}}), {{n}} nouveaux avis.
 
 ## 2. Rapport (à envoyer au client après validation)
 
@@ -54,7 +54,7 @@ Erreur Marketing Bordeaux
 - [ ] Valider les chiffres et envoyer le rapport. Recommandé : envoi avant le {{date}}.
 - [ ] Recommandations 1 à 3 : {{valider / modifier}}. Toute dépense publicitaire ou changement de prix reste une décision du client.
 - [ ] {{Si fin d'engagement dans moins de 45 jours}} Préparer le rappel de fin d'engagement initial (au moins 15 jours avant le {{date}}, CGV art. 5.3). Recommandé : l'envoyer avec ce rapport.
-- [ ] Rentabilité consultant (interne, ne pas envoyer) : {{heures passées}} h ce mois pour 179 €, soit {{€/h}} contre un plancher de 30 €/h et un plafond de 4 h par mois.
+- [ ] Rentabilité consultant (interne, ne pas envoyer) : {{heures passées}} h ce mois pour 179 € HT, soit {{€/h}} contre un plancher de 30 €/h et un plafond de 4 h par mois.
 
 ## 4. Hypothèses et données manquantes
 - Ticket moyen ou prix moyen de la prestation : déclaré par le client le {{date}}, non vérifié.

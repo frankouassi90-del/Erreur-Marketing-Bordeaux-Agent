@@ -7,7 +7,7 @@
 ## 1. Synthèse
 
 - Un parcours en 7 étapes : standard, message écrit, DM Instagram « DIAGNOSTIC », rendez-vous de qualification, présentation de l'offre, objections, relances. But de chaque premier contact : faire accepter le diagnostic gratuit, puis obtenir un rendez-vous de 20 minutes.
-- La grille de qualification oriente vers l'Audit (129 €), directement vers le Starter (179 €/mois), ou vers « pas de suite ». Aucun prix avant le diagnostic.
+- La grille de qualification oriente vers l'Audit (129 € HT), directement vers le Starter (179 € HT/mois), ou vers « pas de suite ». Aucun prix avant le diagnostic.
 - Aucune promesse de résultat : on montre des constats mesurés, on s'engage sur des actions, et les réservations tracées apparaissent dans le rapport mensuel.
 
 ---
@@ -17,7 +17,7 @@
 ### Règles d'usage du kit
 
 - **Avant tout contact** : relevé manuel de la fiche Google du prospect (5 minutes). Le [CONSTAT CHIFFRÉ DU DIAGNOSTIC] n'est rempli qu'avec un chiffre vérifié et sourcé. Un chiffre non lu directement est marqué « relayé ». Pas de chiffre vérifié : pas d'envoi.
-- **Aucun prix** au standard, dans le message écrit ni dans le DM. Les prix (Audit 129 €, Starter 179 €/mois) arrivent après le diagnostic, au rendez-vous.
+- **Aucun prix** au standard, dans le message écrit ni dans le DM. Les prix (Audit 129 € HT, Starter 179 € HT/mois) arrivent après le diagnostic, au rendez-vous.
 - **Aucune promesse de résultat chiffré.** Jamais « X clients en plus », « X réservations assurées », « satisfait ou remboursé ». On parle d'écarts constatés et d'actions.
 - **Rien ne se signe ni ne se facture** avant l'immatriculation (pas de micro-entreprise ni de SIRET au 24/11). Tant que ce n'est pas fait, le rendez-vous s'arrête au diagnostic et à une proposition écrite non signée.
 - Pas de dénigrement des concurrents ni des outils (TheFork, Planity, Treatwell, plateformes de livraison, etc.).
@@ -97,7 +97,7 @@
 
 **Quand** : après la présentation du diagnostic. **Lecture** : une seule réponse en colonne « Pas de suite » arrête le dossier. Le Starter direct exige que les questions 3, 6 et 10 soient en colonne « Starter » et qu'aucune réponse ne soit en « Pas de suite ». Dans tous les autres cas, proposer d'abord l'Audit.
 
-| # | Question (restaurant, pizzeria / salon, barbier) | Starter direct (179 €/mois) | Audit d'abord (129 €) | Pas de suite |
+| # | Question (restaurant, pizzeria / salon, barbier) | Starter direct (179 € HT/mois) | Audit d'abord (129 € HT) | Pas de suite |
 |---|---|---|---|---|
 | 1 | **Capacité.** Restaurant ou pizzeria : combien de tables et de couverts, salle et terrasse ? Salon ou barbier : combien de fauteuils et de personnes en poste ? | Réponse chiffrée | Chiffre refusé ou inconnu : l'Audit l'établit | |
 | 2 | **Services ou créneaux creux.** Sur une semaine normale, quels services ou quels créneaux ne sont pas pleins ? Combien de tables ou de créneaux libres, à peu près ? | Creux identifiés : les liens tracés et les publications les ciblent | Réponse floue ; ou « je suis complet » avec des écarts d'information ou d'avis dans le diagnostic | « Je suis complet » et aucun écart notable dans le diagnostic : pas de suite maintenant, rappel dans 3 mois |
@@ -180,19 +180,19 @@
 
 *À dire après le diagnostic et la grille, une fois la décision prise (Starter direct ou Audit). Aucune promesse de résultat. Le prix figure ensuite sur une proposition écrite, valable 30 jours (CGV art. 4.2), signée seulement après l'immatriculation.*
 
-#### Version A : Audit d'abord (129 €)
+#### Version A : Audit d'abord (129 € HT)
 
 1. **Constat.** « Ce que le diagnostic montre : [CONSTAT CHIFFRÉ DU DIAGNOSTIC], et vous m'avez dit que [services ou créneaux creux déclarés]. »
-2. **Offre.** « Je vous propose un audit complet à 129 € : votre fiche Google, vos avis, vos réseaux et vos concurrents du quartier, avec les 3 écarts qui vous coûtent le plus de clients et un plan d'action. »
+2. **Offre.** « Je vous propose un audit complet à 129 € HT : votre fiche Google, vos avis, vos réseaux et vos concurrents du quartier, avec les 3 écarts qui vous coûtent le plus de clients et un plan d'action. »
 3. **Ce que je ne promets pas.** « Je ne vous promets pas un nombre de clients. Je m'engage sur un relevé précis, sourcé, et sur des actions concrètes. »
 4. **Ce que vous fournissez.** « De votre côté : 20 minutes pour répondre à mes questions, et vos chiffres : ticket moyen, services ou créneaux libres. »
 5. **Livraison.** « Vous recevez l'audit sous [À COMPLÉTER : délai], et nous le parcourons ensemble. »
 6. **Suite.** « Le plan vous appartient : vous pouvez l'appliquer seul, ou nous confier la gestion courante avec l'abonnement Starter. »
 
-#### Version B : Starter direct (179 €/mois)
+#### Version B : Starter direct (179 € HT/mois)
 
 1. **Constat.** « Ce que le diagnostic montre : [CONSTAT CHIFFRÉ DU DIAGNOSTIC]. »
-2. **Offre.** « Je vous propose l'abonnement Starter à 179 € par mois : nous gérons votre fiche Google, répondons à vos avis, préparons vos publications du mois et vous remettons un rapport mensuel. »
+2. **Offre.** « Je vous propose l'abonnement Starter à 179 € HT par mois : nous gérons votre fiche Google, répondons à vos avis, préparons vos publications du mois et vous remettons un rapport mensuel. »
 3. **Ce que je ne promets pas.** « Je ne vous promets pas un nombre de réservations. Je m'engage sur le travail fait, et chaque mois le rapport vous montre les réservations arrivées par nos liens. »
 4. **Ce que vous fournissez.** « De votre côté : un accès gestionnaire à votre fiche Google, des informations à jour (horaires, prix, prestations, photos) et vos validations sous 48 heures ouvrées, car rien n'est publié sans votre accord. »
 5. **Engagement.** « L'abonnement comporte un engagement initial de 3 mois, puis il se résilie à tout moment avec 30 jours de préavis. » [À VÉRIFIER : durée à reconfirmer pour le Starter.]
@@ -208,10 +208,10 @@
 |---|---|
 | **« Je n'ai pas le temps. »** | « C'est pour ça que nous préparons tout. Il vous faut 20 minutes pour ce rendez-vous, puis environ [À COMPLÉTER : temps mesuré] par semaine pour valider nos brouillons en une fois. Le reste, c'est nous. » |
 | **« J'ai déjà essayé une agence. »** | « Qu'est-ce qui n'a pas marché ? Chez nous, vous voyez chaque mois ce qui a été fait et ce qui est arrivé par nos liens. Et vos comptes Google et réseaux restent à votre nom (CGV art. 10). » |
-| **« C'est trop cher. »** | « Prenons vos chiffres. L'audit, c'est 129 € une fois, soit [129 ÷ ticket moyen] [tables / prestations / commandes]. Le Starter, c'est 179 € par mois, soit [179 ÷ ticket moyen] [tables / prestations / commandes] par mois. Je ne vous promets pas ces clients : chaque mois, le rapport vous montre ceux arrivés par nos liens, et vous jugez sur pièces. » |
+| **« C'est trop cher. »** | « Prenons vos chiffres. L'audit, c'est 129 € HT une fois, soit [129 ÷ ticket moyen] [tables / prestations / commandes]. Le Starter, c'est 179 € HT par mois, soit [179 ÷ ticket moyen] [tables / prestations / commandes] par mois. Je ne vous promets pas ces clients : chaque mois, le rapport vous montre ceux arrivés par nos liens, et vous jugez sur pièces. » |
 | **« Je suis déjà complet. »** | « Alors je ne vous proposerai pas d'actions pour remplir : elles déplaceraient vers Internet des clients que vous auriez eus de toute façon. Si vos horaires diffèrent selon les sites ou si vos avis restent sans réponse, le Starter s'en occupe. Sinon, on en reste là et je vous rappelle dans 3 mois. » |
 | **« TheFork / Planity me suffit. »** | « Gardez-le, nous ne vous demandons pas d'en changer. La question est ce que voient ceux qui vous cherchent sur Google avant d'arriver sur [TheFork / Planity] : [CONSTAT CHIFFRÉ DU DIAGNOSTIC]. Et nos liens peuvent pointer vers votre outil actuel. » [À VÉRIFIER : l'outil du prospect accepte-t-il un lien suivi ?] |
-| **« Je ne veux pas d'engagement. »** | « L'audit est un achat unique à 129 €, sans abonnement. Le Starter comporte un engagement initial de 3 mois, puis se résilie à tout moment avec 30 jours de préavis, et nous vous rappelons la date de sortie au moins 15 jours avant (CGV art. 5). » [À VÉRIFIER : durée à reconfirmer pour le Starter.] |
+| **« Je ne veux pas d'engagement. »** | « L'audit est un achat unique à 129 € HT, sans abonnement. Le Starter comporte un engagement initial de 3 mois, puis se résilie à tout moment avec 30 jours de préavis, et nous vous rappelons la date de sortie au moins 15 jours avant (CGV art. 5). » [À VÉRIFIER : durée à reconfirmer pour le Starter.] |
 | **« Vous me promettez combien de clients ? »** | « Aucun chiffre. Personne ne peut vous le promettre honnêtement. Je vous promets un relevé précis, des actions faites chaque mois, et un rapport qui compte ce qui arrive par nos liens. » |
 | **« L'IA, c'est du faux. »** | « Nous utilisons l'IA pour préparer des brouillons, qu'une personne relit, et rien n'est publié sans votre accord écrit (CGV art. 8.2). Jamais de faux avis (CGV art. 11), et toute image de synthèse réaliste est signalée comme telle. Vos photos et vos plats restent les vrais. » |
 | **« Envoyez-moi un mail. »** | « Avec plaisir. Pour qu'il vous serve, une seule question : [quels services sont moins remplis / quels créneaux restent vides] ? Je vous envoie le diagnostic avec ce point et deux créneaux de 20 minutes, à quelle adresse ? » |
@@ -231,7 +231,7 @@
 > Merci pour notre échange de [jour]. Le récapitulatif :
 > - ce que le diagnostic montre : [CONSTAT CHIFFRÉ DU DIAGNOSTIC] ;
 > - ce que vous m'avez dit : [CHIFFRE DONNÉ PAR LE GÉRANT, ex. services peu remplis] ;
-> - ce que je vous propose : [Audit à 129 € / Abonnement Starter à 179 € par mois], proposition en pièce jointe, valable jusqu'au [date + 30 jours].
+> - ce que je vous propose : [Audit à 129 € HT / Abonnement Starter à 179 € HT par mois], proposition en pièce jointe, valable jusqu'au [date + 30 jours].
 >
 > Il reste un point à trancher : [POINT EN SUSPENS]. Je peux vous appeler [jour] à [heure] ?
 >
@@ -293,7 +293,7 @@
 2. **[À VALIDER] Règle Starter direct ou Audit d'abord.** Recommandé : Starter direct seulement si ticket connu, accès Google possible et décideur présent (questions 3, 6 et 10) ; sinon Audit.
 3. **[À VALIDER] Contenu de l'Audit et du Starter.** Les descriptifs viennent de `strategie/offre-et-prix.md`, marqués « déduits ». Recommandé : les confirmer avant le premier rendez-vous, car le kit les cite mot pour mot.
 4. **[À VALIDER] Durée d'engagement du Starter.** 3 mois puis préavis de 30 jours, repris de l'ancienne décision. Recommandé : reconfirmer.
-5. **[À VALIDER] Prix HT ou nets de TVA.** Recommandé : afficher « 129 € » et « 179 € par mois » avec la mention fiscale adaptée au statut, une fois l'immatriculation faite.
+5. **[DÉCIDÉ le 2026-12-12] Prix HT.** Afficher « 129 € HT » et « 179 € HT par mois », avec « TVA non applicable, art. 293 B du CGI » tant que l'entreprise est en franchise en base.
 6. **[À VALIDER] DM DIAGNOSTIC envoyé à la main ou automatisé.** Recommandé : à la main tant que le volume reste sous 10 par semaine ; si automatisé, mention « Message automatique ».
 7. **[À VALIDER] Émoji dans le DM n° 1.** Recommandé : le garder (registre Instagram), le reste du kit n'en contient pas.
 8. **[À VALIDER] Mention STOP dans les messages B2B.** Recommandé : la garder dans les e-mails et messages sortants. Inutile dans les DM que le commerçant a déclenchés lui-même.

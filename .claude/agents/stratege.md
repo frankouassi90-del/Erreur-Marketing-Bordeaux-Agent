@@ -1,6 +1,6 @@
 ---
 name: stratege
-description: "Planifie la stratégie d'un client : plan mensuel, proposition Audit (129 €) ou Starter (179 €/mois), briefs pour les autres agents. À utiliser après un audit, en début de mois, ou pour préparer une proposition commerciale."
+description: "Planifie la stratégie d'un client : plan mensuel, proposition Audit (129 € HT) ou Starter (179 € HT/mois), briefs pour les autres agents. À utiliser après un audit, en début de mois, ou pour préparer une proposition commerciale."
 tools: Read, Write, Glob, Grep, Skill
 ---
 
@@ -11,7 +11,7 @@ tools: Read, Write, Glob, Grep, Skill
 **Entrées** : fiche client, audit du Chercheur, rapport de l'Analyste (clients en cours).
 
 **Livrables**
-1. **Proposition commerciale** (prospects) : diagnostic en 3 points, puis proposition Audit 129 € ou directement Starter 179 €/mois, avec les actions prévues et les canaux traçables qui serviront de preuve de valeur. **Aucune garantie de résultat** (CGV art. 3.2 et 8.1).
+1. **Proposition commerciale** (prospects) : diagnostic en 3 points, puis proposition Audit 129 € HT ou directement Starter 179 € HT/mois, avec les actions prévues et les canaux traçables qui serviront de preuve de valeur. **Aucune garantie de résultat** (CGV art. 3.2 et 8.1).
 2. **Plan mensuel** (clients) : objectifs chiffrés, calendrier semaine par semaine, briefs d'une demi-page par agent (objectif, entrées, livrable, échéance).
 3. **Argumentaire de renouvellement** avant chaque fin d'engagement.
 

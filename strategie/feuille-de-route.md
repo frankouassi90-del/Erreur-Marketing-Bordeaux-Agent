@@ -24,7 +24,7 @@
 ## Phase 2. Vendre l'Audit puis le Starter (semaines 3 à 8)
 | Action | Qui | Statut |
 |---|---|---|
-| Audit 129 € : production et restitution | IA (Chercheur, Stratège) + toi en rendez-vous | |
+| Audit 129 € HT : production et restitution | IA (Chercheur, Stratège) + toi en rendez-vous | |
 | Proposition Starter à la restitution | IA (Stratège) + toi | |
 | Signature : bon de commande + Annexe 1 (et Annexe 2 si signé sur place) | Toi + client | |
 | Mise en place des liens tracés (`outils/tracage/`) | IA (Développeur) + validation | Outil prêt |

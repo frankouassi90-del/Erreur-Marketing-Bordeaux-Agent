@@ -23,8 +23,8 @@
 ## Économie
 - Ticket moyen : 36 € TTC hors boissons au dîner (32,73 € HT) ; midi [À COMPLÉTER] (18 à 21 € selon un extrait) ; panier avec vin [À COMPLÉTER]
 - Capacité : [À COMPLÉTER] couverts ; mardi à samedi, midi et soir (10 services) ; « affiche souvent complet » selon un article non daté
-- Repère de valeur : une table de 2 au dîner ≈ 65 € HT ; 3 tables tracées par mois couvrent le Starter (179 €)
-- Issue visée : Diagnostic offert, puis Audit 129 €, puis Starter
+- Repère de valeur : une table de 2 au dîner ≈ 65 € HT ; 3 tables tracées par mois couvrent le Starter (179 € HT)
+- Issue visée : Diagnostic offert, puis Audit 129 € HT, puis Starter
 
 ## Concurrents du quartier
 | Nom | Note | Avis | Atout visible |

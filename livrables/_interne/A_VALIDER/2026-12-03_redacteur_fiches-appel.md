@@ -1,6 +1,6 @@
 # Fiches d'appel : 6 restaurants de Bordeaux [À VALIDER]
 
-*Agent : Rédacteur. Première version le 2026-11-18, réécrite le 2026-12-03 pour l'offre option A (Diagnostic gratuit, Audit 129 €, Starter 179 €/mois, aucune promesse de résultat). Document interne, à ne pas transmettre au prospect. Sources : `livrables/_interne/A_VALIDER/2026-12-03_redacteur_kit-de-vente.md` (script 2.1, grille 2.2, objections 2.5) ; `livrables/_interne/A_VALIDER/2026-11-18_chercheur_prospects-restaurants.md` (relevé du 2026-11-18) ; `livrables/baud-et-millet-bordeaux/A_VALIDER/2026-11-20_chercheur_audit.md` (relevé du 2026-11-20, corrections de la section 2.6) ; `clients/vivants-bordeaux/fiche-client.md` ; `livrables/vivants-bordeaux/A_VALIDER/2026-11-18_chercheur_audit.md` ; `strategie/offre-et-prix.md`.*
+*Agent : Rédacteur. Première version le 2026-11-18, réécrite le 2026-12-03 pour l'offre option A (Diagnostic gratuit, Audit 129 € HT, Starter 179 € HT/mois, aucune promesse de résultat). Document interne, à ne pas transmettre au prospect. Sources : `livrables/_interne/A_VALIDER/2026-12-03_redacteur_kit-de-vente.md` (script 2.1, grille 2.2, objections 2.5) ; `livrables/_interne/A_VALIDER/2026-11-18_chercheur_prospects-restaurants.md` (relevé du 2026-11-18) ; `livrables/baud-et-millet-bordeaux/A_VALIDER/2026-11-20_chercheur_audit.md` (relevé du 2026-11-20, corrections de la section 2.6) ; `clients/vivants-bordeaux/fiche-client.md` ; `livrables/vivants-bordeaux/A_VALIDER/2026-11-18_chercheur_audit.md` ; `strategie/offre-et-prix.md`.*
 
 > **À lire avant chaque appel.** Tous les chiffres ci-dessous sont relayés par des annuaires, des guides et la presse, à une date de collecte souvent inconnue. Aucun n'a été lu sur Google. Faites le relevé Google Maps (5 minutes) avant de décrocher. Si la valeur relevée diffère, c'est la vôtre qui compte : corrigez l'accroche. Si le constat de l'accroche n'est pas confirmé, ne l'utilisez pas.
 >
@@ -11,7 +11,7 @@
 ## 1. Synthèse
 
 - 6 fiches d'appel prêtes. 3 restaurants sont appelables dès la vérification faite (Baud et Millet, Vivants, Le Cinq) ; 3 n'ont pas de standard fixe connu (La Table de Bécassine, Le Bistro du Musée, Bistrot La Rémoulade) : le relevé Google Maps doit le fournir.
-- Issue attendue pour chacun : Diagnostic offert, puis Audit 129 €, puis Starter 179 €/mois. Starter direct seulement si le ticket est connu, l'accès Google possible et le décideur présent.
+- Issue attendue pour chacun : Diagnostic offert, puis Audit 129 € HT, puis Starter 179 € HT/mois. Starter direct seulement si le ticket est connu, l'accès Google possible et le décideur présent.
 - Ordre recommandé : Baud et Millet d'abord (audit du 2026-11-20 le plus complet), puis Vivants (audit complet prêt, mais restaurant peut-être complet).
 
 ---
@@ -22,10 +22,10 @@
 
 | Ordre | Restaurant | Standard fixe | Créneau d'appel proposé | Constat de l'accroche | Point de vigilance | Issue la plus probable (hypothèse) |
 |---|---|---|---|---|---|---|
-| 1 | Baud et Millet | 05 56 79 05 77 | Mardi à samedi, 15 h à 17 h (cohérent avec les horaires relayés) | Aucune réservation en ligne trouvée, alors que les guides conseillent de réserver | « Affiche souvent complet » (Le Bonbon) : savoir quels services ne sont pas pleins | Diagnostic puis Audit 129 € orienté réputation et informations pratiques ; Starter ensuite |
+| 1 | Baud et Millet | 05 56 79 05 77 | Mardi à samedi, 15 h à 17 h (cohérent avec les horaires relayés) | Aucune réservation en ligne trouvée, alors que les guides conseillent de réserver | « Affiche souvent complet » (Le Bonbon) : savoir quels services ne sont pas pleins | Diagnostic puis Audit 129 € HT orienté réputation et informations pratiques ; Starter ensuite |
 | 2 | Vivants | 09 78 81 13 55 | Mardi à vendredi, 15 h à 18 h (hypothèse) | Michelin : réservation gérée en direct, aucune réservation en ligne trouvée | Peut-être complet (reconnu par les guides, chef qui tient aussi Ressources) | Starter si écarts d'information confirmés ; pas de suite maintenant si complet sans écart |
-| 3 | Le Cinq | 05 57 87 36 50 ou 09 71 28 98 32 (à trancher) | [À COMPLÉTER] (horaires peu plausibles) ; hypothèse 15 h à 17 h en semaine | Deux numéros différents selon les annuaires, prix et horaires renvoyés au téléphone | Ticket moyen inconnu : intérêt du Starter pour le client non chiffré | Audit 129 € tant que le ticket n'est pas connu |
-| 4 | La Table de Bécassine | [À COMPLÉTER] (à relever sur Google Maps) | Lundi à vendredi, 15 h à 17 h (hypothèse, horaires non confirmés) | Réservable sur TheFork, aucun canal direct trouvé | TheFork : distinguer nos réservations des siennes dans le rapport | Audit 129 € ; Starter si origine des réservations distinguable |
+| 3 | Le Cinq | 05 57 87 36 50 ou 09 71 28 98 32 (à trancher) | [À COMPLÉTER] (horaires peu plausibles) ; hypothèse 15 h à 17 h en semaine | Deux numéros différents selon les annuaires, prix et horaires renvoyés au téléphone | Ticket moyen inconnu : intérêt du Starter pour le client non chiffré | Audit 129 € HT tant que le ticket n'est pas connu |
+| 4 | La Table de Bécassine | [À COMPLÉTER] (à relever sur Google Maps) | Lundi à vendredi, 15 h à 17 h (hypothèse, horaires non confirmés) | Réservable sur TheFork, aucun canal direct trouvé | TheFork : distinguer nos réservations des siennes dans le rapport | Audit 129 € HT ; Starter si origine des réservations distinguable |
 | 5 | Le Bistro du Musée | [À COMPLÉTER] (à relever sur Google Maps) | Lundi à samedi, 15 h à 17 h (hypothèse) | Note agrégée 7,2/10 sur Restoranking contre 8,7/10 sur Mappy | TheFork, et clientèle de passage hors réservation | Starter (avis et réponses aux avis) si accès Google possible ; sinon Audit |
 | 6 | Bistrot La Rémoulade | [À COMPLÉTER] (seul un numéro mobile est publié : ne pas l'utiliser) | [À COMPLÉTER] (horaires introuvables) | Horaires absents de toutes les sources consultées | « Réservation recommandée pour le dîner » : peut-être plein le soir | À établir ; contact écrit (DIAGNOSTIC) si aucun fixe |
 
@@ -65,8 +65,8 @@
 
 **Issue attendue**
 - Diagnostic offert : accepté, rendez-vous de 20 minutes fixé.
-- Audit 129 € (issue la plus probable) : services pleins ou mal connus ; l'audit porte sur la réputation (notes disparates, avis Google peu visibles depuis fin 2024), les informations pratiques contradictoires et les services non pleins.
-- Starter 179 €/mois : directement si le gérant nomme des dîners non pleins, donne ses tickets et accepte l'accès Google ; sinon après l'audit.
+- Audit 129 € HT (issue la plus probable) : services pleins ou mal connus ; l'audit porte sur la réputation (notes disparates, avis Google peu visibles depuis fin 2024), les informations pratiques contradictoires et les services non pleins.
+- Starter 179 € HT/mois : directement si le gérant nomme des dîners non pleins, donne ses tickets et accepte l'accès Google ; sinon après l'audit.
 - Pas de suite : complet sur tous les services sans écart qu'il veuille corriger, refus de tout accès à la fiche Google, ou aucun décideur joignable.
 
 **Compte-rendu**
@@ -104,8 +104,8 @@
 
 **Issue attendue**
 - Diagnostic offert : accepté, rendez-vous fixé.
-- Starter 179 €/mois : horaires contradictoires confirmés sur Google et accès gestionnaire possible (issue la plus probable si le gérant veut corriger, hypothèse).
-- Audit 129 € : si le gérant veut d'abord un état complet, Vivants et Ressources.
+- Starter 179 € HT/mois : horaires contradictoires confirmés sur Google et accès gestionnaire possible (issue la plus probable si le gérant veut corriger, hypothèse).
+- Audit 129 € HT : si le gérant veut d'abord un état complet, Vivants et Ressources.
 - Pas de suite maintenant : complet et aucun écart confirmé sur la fiche ; rappel dans 3 mois.
 
 **Compte-rendu**
@@ -143,8 +143,8 @@
 
 **Issue attendue**
 - Diagnostic offert : accepté, rendez-vous fixé.
-- Audit 129 € (issue la plus probable) : ticket inconnu, informations pratiques à remettre d'aplomb (numéro, horaires, prix).
-- Starter 179 €/mois : ticket connu, numéro tranché, accès Google possible.
+- Audit 129 € HT (issue la plus probable) : ticket inconnu, informations pratiques à remettre d'aplomb (numéro, horaires, prix).
+- Starter 179 € HT/mois : ticket connu, numéro tranché, accès Google possible.
 - Pas de suite : activité arrêtée, ou refus de tout accès à la fiche Google.
 
 **Compte-rendu**
@@ -182,8 +182,8 @@
 
 **Issue attendue**
 - Diagnostic offert : accepté, rendez-vous fixé.
-- Audit 129 € (issue la plus probable) : écart de ticket à lever, part de TheFork à mesurer, origine des réservations à organiser.
-- Starter 179 €/mois : origine distinguable (export de source ou registre), ticket connu, accès Google possible.
+- Audit 129 € HT (issue la plus probable) : écart de ticket à lever, part de TheFork à mesurer, origine des réservations à organiser.
+- Starter 179 € HT/mois : origine distinguable (export de source ou registre), ticket connu, accès Google possible.
 - Pas de suite : refus de tout outil, de tout registre et de tout accès à la fiche Google.
 
 **Compte-rendu**
@@ -221,8 +221,8 @@
 
 **Issue attendue**
 - Diagnostic offert : accepté, rendez-vous fixé.
-- Starter 179 €/mois (issue la plus probable si l'accès Google est possible) : la note agrégée et les réponses aux avis relèvent de la gestion courante.
-- Audit 129 € : si le gérant veut d'abord comprendre l'écart de notes et la part de TheFork.
+- Starter 179 € HT/mois (issue la plus probable si l'accès Google est possible) : la note agrégée et les réponses aux avis relèvent de la gestion courante.
+- Audit 129 € HT : si le gérant veut d'abord comprendre l'écart de notes et la part de TheFork.
 - Pas de suite : refus de tout accès à la fiche Google et de l'audit.
 
 **Compte-rendu**
@@ -260,8 +260,8 @@
 
 **Issue attendue**
 - Diagnostic offert : accepté, rendez-vous fixé.
-- Starter 179 €/mois : horaires à publier et fiche à tenir à jour, accès Google possible.
-- Audit 129 € : si le gérant veut d'abord un état complet avant de déléguer.
+- Starter 179 € HT/mois : horaires à publier et fiche à tenir à jour, accès Google possible.
+- Audit 129 € HT : si le gérant veut d'abord un état complet avant de déléguer.
 - Pas de suite : aucun canal de contact professionnel trouvé, ou refus de tout accès à la fiche Google.
 
 **Compte-rendu**
@@ -291,7 +291,7 @@
 - Les créneaux d'appel sont déduits des jours de service relayés et de l'hypothèse du kit (15 h à 17 h hors service). Les heures de service connues sont relayées : dîner de Vivants (19 h 30 à 21 h 30, Foodle et Cylex) et services de Baud et Millet (Arrivalguides, 118712).
 - 09 78 81 13 55 (Vivants) et 09 71 28 98 32 (Le Cinq) sont des numéros non mobiles publiés par des annuaires ; je les traite comme des standards fixes.
 - Les « issues les plus probables » du tableau sont des hypothèses de travail. La décision se prend sur les réponses du gérant, selon la grille du kit.
-- Repère interne (pas pour le téléphone, `strategie/offre-et-prix.md` et audit Baud et Millet 2.4) : une table de 2 au dîner à 36 € TTC par couvert vaut environ 65 € HT, donc 3 tables tracées par mois couvrent le Starter à 179 €. C'est un argument de rapport, jamais une promesse.
+- Repère interne (pas pour le téléphone, `strategie/offre-et-prix.md` et audit Baud et Millet 2.4) : une table de 2 au dîner à 36 € TTC par couvert vaut environ 65 € HT, donc 3 tables tracées par mois couvrent le Starter à 179 € HT. C'est un argument de rapport, jamais une promesse.
 - Double rentabilité (hypothèses non mesurées, `strategie/offre-et-prix.md`) : Audit 43 à 65 €/h, Starter environ 56 €/h à 3 h par mois. Les deux dépassent le plancher de 30 €/h si les temps sont tenus.
 - Relecture de ton faite à la main selon CLAUDE.md, règle 8 (vouvoiement, phrases courtes, pas de superlatif, pas de tiret cadratin).
 - Aucune donnée personnelle de client final. Les seules personnes nommées (Gérard Baud, Xavier Brung) le sont publiquement par la presse en tant que professionnels ; aucun numéro mobile n'est recopié.

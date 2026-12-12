@@ -34,7 +34,7 @@
 
 ## Offre et contrat
 - Statut : prospect
-- Offre : ancienne proposition de pilote garanti archivée (`archives/offre-garantie/`) ; à reprendre avec l'offre A (Diagnostic offert, Audit 129 €, Starter 179 €)
+- Offre : ancienne proposition de pilote garanti archivée (`archives/offre-garantie/`) ; à reprendre avec l'offre A (Diagnostic offert, Audit 129 € HT, Starter 179 € HT)
 - Canaux traçables : outil de génération prêt (`outils/tracage/`), liens non générés faute d'URL de base et de J1 ; prévus (gbp_reserver, site_bouton, gbp_post, email_reactivation si fichier, gads en option, instagram_bio)
 - Abonnement : aucun
 

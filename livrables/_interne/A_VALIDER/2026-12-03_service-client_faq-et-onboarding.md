@@ -33,8 +33,8 @@
 | Étape | Prix | Ce que vous obtenez |
 |---|---|---|
 | Diagnostic | Gratuit, sans engagement | Un constat rapide sur votre fiche Google, vos avis et 2 ou 3 concurrents proches |
-| Audit | 129 € | Un audit complet et 3 écarts prioritaires à corriger, avec un plan d'action |
-| Starter | 179 € par mois | La gestion courante de votre présence Google et un rapport mensuel |
+| Audit | 129 € HT | Un audit complet et 3 écarts prioritaires à corriger, avec un plan d'action |
+| Starter | 179 € HT par mois | La gestion courante de votre présence Google et un rapport mensuel |
 | Suivi mensuel | Sur devis | Le Starter, plus publicité locale, relance de vos anciens clients ou vidéos |
 
 [À COMPLÉTER : « HT, TVA en sus » ou « TVA non applicable, art. 293 B du CGI », selon le statut retenu à l'immatriculation.]
@@ -45,7 +45,7 @@
 Un constat rapide sur votre fiche Google, vos avis et 2 ou 3 concurrents proches de chez vous. Il est gratuit et ne vous engage à rien. Pour le demander, il suffit d'écrire « DIAGNOSTIC ». Délai d'envoi : [À COMPLÉTER].
 *Source : `strategie/offre-et-prix.md`.*
 
-**3. Que contient l'Audit à 129 € ?**
+**3. Que contient l'Audit à 129 € HT ?**
 
 Un audit complet de votre fiche Google, de vos avis, de vos réseaux sociaux et des concurrents de votre quartier. Vous recevez les 3 écarts prioritaires à corriger et un plan d'action. [À COMPLÉTER : rendez-vous de restitution, délai de remise, descriptif à confirmer.] L'Audit est une prestation ponctuelle : il ne vous engage pas à prendre un abonnement.
 *Source : `strategie/offre-et-prix.md` (descriptif « à confirmer »).*

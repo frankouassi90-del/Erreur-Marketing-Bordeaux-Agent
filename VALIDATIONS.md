@@ -1,13 +1,13 @@
 # Décisions en attente de validation
 
-*État au 2026-12-03, après le passage à l'option A (Diagnostic gratuit, Audit 129 €, Starter 179 €/mois, sans garantie). Coche `[x]` ou corrige la recommandation. Ordre : ce qui bloque le plus en premier.*
+*État au 2026-12-03, après le passage à l'option A (Diagnostic gratuit, Audit 129 € HT, Starter 179 € HT/mois, sans garantie). Coche `[x]` ou corrige la recommandation. Ordre : ce qui bloque le plus en premier.*
 
 ## A. Bloquant avant toute vente
 
 | # | Décision | Recommandation | Source |
 |---|---|---|---|
 | A1 | Immatriculation (micro-entreprise, SIRET) | **À faire en premier** : rien ne se facture ni ne se signe avant | `sources/emb/README.md` (pas de SIRET au 24/11) |
-| A2 | Statut TVA : franchise en base ou non | Franchise en base (mention art. 293 B du CGI), à confirmer à l'immatriculation | `strategie/offre-et-prix.md` |
+| A2 | Statut TVA : franchise en base ou non | Franchise en base (mention art. 293 B du CGI), à confirmer à l'immatriculation. Prix affichés HT partout (décidé le 2026-12-12) | `strategie/offre-et-prix.md` |
 | A3 | Descriptif exact de l'Audit et du Starter | Reprendre ceux de `offre-et-prix.md` de la base EMB (non importé) | idem |
 | A4 | Engagement Starter | 3 mois puis mensuel, préavis 30 jours (repris de l'ancienne offre, à reconfirmer) | `docs/cgv.md` art. 5 |
 | A5 | Kit de vente et fiches d'appel (réécrits pour l'offre A) | Valider, puis tester sur 5 appels | `livrables/_interne/A_VALIDER/2026-12-03_*` |
@@ -47,4 +47,5 @@
 | Date | Décision | Choix |
 |---|---|---|
 | 2026-11-18 | A1 à A10 (ancienne offre) | Validées : pilote garanti 590 €, Essentiel 199 € |
-| 2026-12-03 | Option A | Remplace l'offre du 18/11 : Diagnostic gratuit, Audit 129 €, Starter 179 €/mois, sans garantie. Ancienne offre archivée dans `archives/offre-garantie/` |
+| 2026-12-03 | Option A | Remplace l'offre du 18/11 : Diagnostic gratuit, Audit 129 € HT, Starter 179 € HT/mois, sans garantie. Ancienne offre archivée dans `archives/offre-garantie/` |
+| 2026-12-12 | Affichage des prix | HT partout ; mention art. 293 B tant que franchise en base |

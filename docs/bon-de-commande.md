@@ -13,8 +13,8 @@ Effectif salarié : {{nombre}}. Lieu de signature : {{dans les locaux du Prestat
 
 | ☐ | Prestation | Prix | Facturation |
 |---|---|---|---|
-| ☐ | **Audit** | 129 € | À la commande, payable à 30 jours |
-| ☐ | **Abonnement Starter** | 179 € / mois | Mensuelle, d'avance, par prélèvement SEPA le {{5}} |
+| ☐ | **Audit** | 129 € HT | À la commande, payable à 30 jours |
+| ☐ | **Abonnement Starter** | 179 € HT / mois | Mensuelle, d'avance, par prélèvement SEPA le {{5}} |
 | ☐ | **Suivi mensuel** | {{devis}} € / mois | Selon devis joint |
 | ☐ | **Option** : {{description}} | {{prix}} € HT | {{modalités}} |
 

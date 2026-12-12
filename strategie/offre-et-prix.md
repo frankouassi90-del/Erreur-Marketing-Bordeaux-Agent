@@ -7,12 +7,12 @@
 | Étape | Prix | Contenu (à confirmer) | Rôle |
 |---|---|---|---|
 | **Diagnostic** | Gratuit | Constat rapide sur la fiche Google, les avis et 2 ou 3 concurrents proches, envoyé après le mot-clé « DIAGNOSTIC » | Porte d'entrée |
-| **Audit** | 129 € | Audit complet : fiche Google, avis, réseaux, concurrents du quartier, 3 écarts prioritaires et plan d'action | Première vente, preuve de sérieux |
-| **Starter** | 179 €/mois | Gestion de la fiche Google, réponses aux avis, publications mensuelles, rapport mensuel avec les réservations tracées | Revenu récurrent |
+| **Audit** | 129 € HT | Audit complet : fiche Google, avis, réseaux, concurrents du quartier, 3 écarts prioritaires et plan d'action | Première vente, preuve de sérieux |
+| **Starter** | 179 € HT/mois | Gestion de la fiche Google, réponses aux avis, publications mensuelles, rapport mensuel avec les réservations tracées | Revenu récurrent |
 | **Suivi mensuel** | Sur devis | Starter + publicité locale, réactivation clients, vidéos | Montée en gamme |
 
 - **Aucune garantie de résultat.** Obligation de moyens (CGV art. 8).
-- **HT ou TTC** : à fixer selon le statut TVA. En micro-entreprise sous franchise, les prix s'entendent nets, avec la mention « TVA non applicable, art. 293 B du CGI » [À VÉRIFIER avec ton statut].
+- **Prix affichés HT** (décision du 2026-12-12). Tant que l'entreprise est en franchise en base de TVA, le client paie le montant HT, avec la mention « TVA non applicable, art. 293 B du CGI ». Si l'entreprise devient redevable (dépassement du seuil, non vérifié pour 2026 : environ 37 500 € par an pour les services), on ajoute 20 % : Audit 154,80 € TTC, Starter 214,80 € TTC/mois. Le prix net ne change pas.
 - **Engagement Starter** : 3 mois, puis mensuel avec préavis de 30 jours (CGV art. 5) [à reconfirmer : décision prise pour l'ancienne offre].
 
 ## Économie (hypothèses, non mesurées)
