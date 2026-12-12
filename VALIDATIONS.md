@@ -34,6 +34,7 @@
 | C3 | Salon L'Essentiel | Diagnostic offert, ou abandon : adresse contradictoire, données à confirmer |
 | C4 | Chaque message de prospection | Relire le constat chiffré et sa source avant envoi |
 | C5 | Liste de 38 salons à 5 km (base EMB, `donnees/`) | L'importer pour la croiser avec la liste des 20 restaurants |
+| C6 | NOZA Pizza Lab, PLANQUÉ, Pizzeria Lagrange, BK's Smash, Resto Grill St Michel (relevés le 12/12) | Relever 2 concurrents chacun, puis visite sur place avec le diagnostic imprimé (`livrables/_interne/A_VALIDER/2026-12-12_redacteur_fiches-terrain-5-prospects.md`) |
 
 ## D. Confort (non bloquant)
 

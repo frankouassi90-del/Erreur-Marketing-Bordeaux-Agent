@@ -6,6 +6,8 @@
 >
 > **Au téléphone** : aucun prix, aucune promesse de résultat. Objectif : faire accepter le diagnostic gratuit et obtenir un rendez-vous de 20 minutes avec le gérant. Les questions de qualification se posent au rendez-vous, ou au téléphone si le gérant décroche et s'y prête. Rien ne se signe avant l'immatriculation.
 
+> **Mise à jour du 2026-12-12** : 5 nouveaux prospects (moins de 40 avis Google, relevés directement) ont leurs fiches dans `livrables/_interne/A_VALIDER/2026-12-12_redacteur_fiches-terrain-5-prospects.md`. Ordre global recommandé en fin de ce fichier-là.
+
 ---
 
 ## 1. Synthèse
@@ -22,7 +24,7 @@
 
 | Ordre | Restaurant | Standard fixe | Créneau d'appel proposé | Constat de l'accroche | Point de vigilance | Issue la plus probable (hypothèse) |
 |---|---|---|---|---|---|---|
-| 1 | Baud et Millet | 05 56 79 05 77 | Mardi à samedi, 15 h à 17 h (cohérent avec les horaires relayés) | Aucune réservation en ligne trouvée, alors que les guides conseillent de réserver | « Affiche souvent complet » (Le Bonbon) : savoir quels services ne sont pas pleins | Diagnostic puis Audit 129 € HT orienté réputation et informations pratiques ; Starter ensuite |
+| 1 | Baud et Millet | 05 56 79 05 77 | Mardi à samedi, 15 h à 17 h (cohérent avec les horaires relayés) | Fiche Google solide (4,5, bouton Réserver), mais horaires contradictoires hors Google et pas d'Instagram (relevé du 2026-12-12) | « Affiche souvent complet » (Le Bonbon) : savoir quels services ne sont pas pleins | Diagnostic puis Audit 129 € HT orienté réputation et informations pratiques ; Starter ensuite |
 | 2 | Vivants | 09 78 81 13 55 | Mardi à vendredi, 15 h à 18 h (hypothèse) | Michelin : réservation gérée en direct, aucune réservation en ligne trouvée | Peut-être complet (reconnu par les guides, chef qui tient aussi Ressources) | Starter si écarts d'information confirmés ; pas de suite maintenant si complet sans écart |
 | 3 | Le Cinq | 05 57 87 36 50 ou 09 71 28 98 32 (à trancher) | [À COMPLÉTER] (horaires peu plausibles) ; hypothèse 15 h à 17 h en semaine | Deux numéros différents selon les annuaires, prix et horaires renvoyés au téléphone | Ticket moyen inconnu : intérêt du Starter pour le client non chiffré | Audit 129 € HT tant que le ticket n'est pas connu |
 | 4 | La Table de Bécassine | [À COMPLÉTER] (à relever sur Google Maps) | Lundi à vendredi, 15 h à 17 h (hypothèse, horaires non confirmés) | Réservable sur TheFork, aucun canal direct trouvé | TheFork : distinguer nos réservations des siennes dans le rapport | Audit 129 € HT ; Starter si origine des réservations distinguable |
@@ -38,8 +40,8 @@
 *19 rue Huguerie, 33000. Fromages à volonté et cave à vins. Score Chercheur : 3. Audit : `livrables/baud-et-millet-bordeaux/A_VALIDER/2026-11-20_chercheur_audit.md`.*
 
 **Avant l'appel (Google Maps)**
-- [ ] Note et nombre d'avis Google. Relayé : aucune note Google trouvée ; TripAligner 4,1 sur 690 avis ; Restoranking 8,4/10 sur 1 428 avis agrégés ; Petit Futé 4,7 sur 46 avis ; Gault&Millau 11/20 (2026). Les avis Google visibles chez Restoranking s'arrêtent à fin 2024.
-- [ ] Bouton Réserver sur la fiche. Relayé : aucune réservation en ligne trouvée, réservation par téléphone (TripAligner).
+- [ ] Note et nombre d'avis Google. **Lu sur Google Maps le 2026-12-12 : note 4,5, nombre d'avis non visible.** Relayé avant ce relevé : TripAligner 4,1 sur 690 avis ; Restoranking 8,4/10 sur 1 428 avis agrégés ; Petit Futé 4,7 sur 46 avis ; Gault&Millau 11/20 (2026). Les avis Google visibles chez Restoranking s'arrêtent à fin 2024.
+- [ ] Bouton Réserver sur la fiche. **Lu sur Google Maps le 2026-12-12 : boutons « Réserver une table » et « Commander » présents, site baudetmillet.com.** Le constat relayé « réservation par téléphone uniquement » (TripAligner) est faux.
 - [ ] Horaires affichés. Relayé : mardi à samedi, 12 h à 14 h 30 (ou 14 h) et 19 h à 22 h (ou 23 h 30), fermé dimanche et lundi (Arrivalguides, 118712). Un extrait Petit Futé indique « mardi au jeudi » : à trancher sur la fiche.
 - [ ] Téléphone affiché. Relayé : 05 56 79 05 77 (TripAligner, 118712).
 - [ ] Date de la dernière publication et des 5 derniers avis. Relayé : [À COMPLÉTER].
@@ -49,7 +51,9 @@
 **Interlocuteur** : exploitant possible : Xavier Brung (location-gérance selon Le Journal des Entreprises, article non daté) ; fondateur : Gérard Baud. Demander le décideur à l'appel.
 
 **Accroche (si le gérant décroche)**
-> « Les guides conseillent de réserver chez Baud et Millet, et je n'ai trouvé aucune réservation en ligne : seulement le téléphone. J'ai préparé un diagnostic gratuit là-dessus. Une question : quels services ne sont pas pleins sur une semaine normale ? »
+> « Votre fiche Google est solide : 4,5 et un bouton Réserver. Mais ailleurs, sur les annuaires, vos horaires ne sont pas les mêmes d'un site à l'autre, et je n'ai pas trouvé de compte Instagram officiel. J'ai préparé un diagnostic gratuit là-dessus. Une question : quels services ne sont pas pleins sur une semaine normale ? »
+
+*Accroche réécrite le 2026-12-12 : l'ancienne (« aucune réservation en ligne ») reposait sur un constat relayé, démenti par le relevé Google. Diagnostic à jour : `livrables/baud-et-millet-bordeaux/A_VALIDER/2026-12-12_redacteur_diagnostic.md`.*
 
 **Questions de qualification (grille 2.2)**
 1. Q2 : quels services ne sont pas pleins sur une semaine normale ? (Le soir n'est peut-être pas le bon créneau.)

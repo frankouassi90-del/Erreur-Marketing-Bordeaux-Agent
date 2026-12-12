@@ -16,7 +16,7 @@
 
 > Bonjour, voici le diagnostic de Baud et Millet (Google Maps, [date du relevé]).
 >
-> 1. Google : 4,5 et un bouton Réserver, c'est un vrai point fort. Comptoir de Sèze : [note] ([nombre]). L'Ampélo : [note] ([nombre]) [À VÉRIFIER SUR GOOGLE MAPS].
+> 1. Google : 4,5 et un bouton Réserver : point fort. Comptoir de Sèze : [note] ([nombre]). L'Ampélo : [note] ([nombre]) [À VÉRIFIER SUR GOOGLE MAPS].
 > 2. Ailleurs : vos horaires diffèrent selon les sites, fermeture à 22 h ou 23 h 30.
 > 3. Instagram : je n'ai pas trouvé de compte officiel.
 >
