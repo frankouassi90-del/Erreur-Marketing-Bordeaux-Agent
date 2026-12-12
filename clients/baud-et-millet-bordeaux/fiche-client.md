@@ -35,7 +35,7 @@
 
 ## Offre et contrat
 - Statut : prospect
-- Diagnostic : non envoyé
+- Diagnostic : brouillon préparé le 2026-12-12 (A_VALIDER), non envoyé, en attente du relevé Google Maps
 - Canaux traçables : aucun
 - Abonnement : aucun
 
