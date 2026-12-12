@@ -1,11 +1,11 @@
 # Diagnostic Baud et Millet [À VALIDER]
 
-*Agent : Rédacteur. Préparé le 2026-12-12 à partir de l'audit du 2026-11-20 (`2026-11-20_chercheur_audit.md`) et de la fiche client. Modèle : `outils/modeles/diagnostic.md`. Aucune page lue directement : tous les chiffres sont relayés. Ne rien envoyer avant le relevé Google Maps manuel (5 minutes) qui remplace chaque [À VÉRIFIER SUR GOOGLE MAPS].*
+*Agent : Rédacteur. Préparé le 2026-12-12 à partir de l'audit du 2026-11-20 (`2026-11-20_chercheur_audit.md`) et de la fiche client. Modèle : `outils/modeles/diagnostic.md`. **Mis à jour le 2026-12-12 (session principale) après lecture directe de la fiche Google Maps** : note 4,5 ; bouton « Réserver une table » présent ; bouton « Commander » ; site baudetmillet.com ; « Ouvre à 19:00 » (relevé un samedi). Le nombre d'avis n'était pas visible (affichage limité). L'erreur prioritaire « réservation par téléphone uniquement » est donc abandonnée.*
 
 ## 1. Synthèse
 
-- Baud et Millet (19 rue Huguerie) : seul canal de réservation trouvé, le téléphone ; horaires contradictoires d'un annuaire à l'autre ; note Google inconnue à ce jour.
-- Erreur retenue : la réservation passe seulement par le téléphone, sur une adresse que les guides conseillent de réserver. Action gratuite : aligner les horaires de la fiche Google.
+- Baud et Millet (19 rue Huguerie) : fiche Google solide (4,5, bouton Réserver, site) ; mais horaires et informations contradictoires sur les autres sites, et aucun compte Instagram officiel trouvé.
+- Erreur retenue : hors Google, le client trouve des horaires différents (fermeture 22 h ou 23 h 30, ouverture mardi à samedi ou mardi à jeudi). Action gratuite : aligner les annuaires sur les horaires de la fiche Google.
 - Le commerçant n'a pas demandé ce diagnostic : c'est un message de prospection, à valider individuellement, avec ligne STOP.
 
 ## 2. Livrables
@@ -16,20 +16,20 @@
 
 > Bonjour, voici le diagnostic de Baud et Millet (Google Maps, [date du relevé]).
 >
-> 1. Avis : [note] sur [nombre] avis [À VÉRIFIER SUR GOOGLE MAPS]. Comptoir de Sèze : [note] ([nombre]). L'Ampélo : [note] ([nombre]) [À VÉRIFIER SUR GOOGLE MAPS].
-> 2. Réservation : je n'ai trouvé que le téléphone, alors que les guides conseillent de réserver (relayé).
-> 3. Fiche : vos horaires diffèrent selon les annuaires, fermeture à 22 h ou 23 h 30 (relayé).
+> 1. Google : 4,5 et un bouton Réserver, c'est un vrai point fort. Comptoir de Sèze : [note] ([nombre]). L'Ampélo : [note] ([nombre]) [À VÉRIFIER SUR GOOGLE MAPS].
+> 2. Ailleurs : vos horaires diffèrent selon les sites, fermeture à 22 h ou 23 h 30.
+> 3. Instagram : je n'ai pas trouvé de compte officiel.
 >
-> Le point qui vous coûte le plus : réserver passe seulement par le téléphone. Un appel pendant le service, le dimanche ou le lundi peut rester sans réponse, et ce client peut réserver ailleurs.
+> Le point qui vous coûte le plus : un client qui regarde un autre site que Google peut voir de mauvais horaires et ne pas venir.
 >
-> À faire seul cette semaine, gratuitement : vérifier les horaires de votre fiche Google.
+> À faire seul cette semaine, gratuitement : recopier les horaires de votre fiche Google sur vos autres fiches (PagesJaunes, TripAdvisor, votre site).
 >
 > Je vous montre le détail en 20 minutes, au téléphone ou sur place : [créneau 1] ou [créneau 2] ?
 >
 > [Votre prénom], Erreurs Marketing Bordeaux
 > Pour ne plus recevoir de message, répondez STOP.
 
-*Avant envoi : remplacer chaque crochet, retirer les mentions « (relayé) » et [À VÉRIFIER SUR GOOGLE MAPS] une fois les chiffres confirmés sur la fiche Google (ou reformuler le constat s'ils ne le sont pas). Si le relevé montre un bouton Réserver actif, le constat 2 et l'erreur prioritaire tombent : basculer sur l'écart d'avis ou de fiche.*
+*Avant envoi : remplacer chaque crochet, retirer les mentions « (relayé) » et [À VÉRIFIER SUR GOOGLE MAPS] une fois les chiffres confirmés sur la fiche Google (ou reformuler le constat s'ils ne le sont pas). Le relevé du 2026-12-12 a montré un bouton Réserver actif : l'erreur a été basculée sur les informations contradictoires hors Google.*
 
 ### 2.2 Version PDF / e-mail (1 page)
 
@@ -45,7 +45,7 @@
 >
 > | | Note Google | Nombre d'avis | Dernier avis |
 > |---|---|---|---|
-> | Baud et Millet | [À VÉRIFIER SUR GOOGLE MAPS] | [À VÉRIFIER SUR GOOGLE MAPS] | [À VÉRIFIER SUR GOOGLE MAPS] |
+> | Baud et Millet | 4,5 (lu le 12/12) | [À VÉRIFIER SUR GOOGLE MAPS] | [À VÉRIFIER SUR GOOGLE MAPS] |
 > | Le Comptoir de Sèze, 23 allées de Tourny ([distance] m) | [À VÉRIFIER SUR GOOGLE MAPS] | [À VÉRIFIER SUR GOOGLE MAPS] | [À VÉRIFIER SUR GOOGLE MAPS] |
 > | L'Ampélo, 3 rue Gobineau ([distance] m) | [À VÉRIFIER SUR GOOGLE MAPS] | [À VÉRIFIER SUR GOOGLE MAPS] | [À VÉRIFIER SUR GOOGLE MAPS] |
 >
@@ -53,7 +53,7 @@
 >
 > **2. Réserver chez vous**
 >
-> Le seul canal de réservation que j'ai trouvé est le téléphone, le 05 56 79 05 77 (relayé). Les guides conseillent pourtant de réserver (Le Bonbon, relayé). Bouton Réserver sur votre fiche Google : [À VÉRIFIER SUR GOOGLE MAPS]. Je n'ai pas trouvé non plus de réservation en ligne chez vos deux voisins (relayé).
+> Votre fiche Google affiche un bouton « Réserver une table » et un bouton « Commander » : c'est un point fort, que vos voisins n'affichent pas tous (à vérifier pour eux). Le reste de votre présence en ligne ne suit pas encore.
 >
 > **3. Votre fiche Google**
 >
@@ -61,11 +61,11 @@
 >
 > **L'erreur qui vous coûte le plus**
 >
-> Pour réserver, il faut vous appeler. Un client qui appelle pendant le service, ou le dimanche et le lundi quand vous êtes fermé, peut ne pas vous joindre. Une partie de ces clients risque de réserver ailleurs sans rappeler. Si certains services ne sont pas complets, c'est sur ceux-là que ces appels comptent.
+> Vos informations ne sont pas les mêmes partout. Sur Google, tout est juste. Mais un client qui passe par un annuaire ou un guide peut lire une fermeture à 22 h au lieu de 23 h 30, ou une ouverture limitée au mardi à jeudi. Il peut alors renoncer à venir un vendredi ou un samedi, ou venir à une heure où vous êtes fermé.
 >
 > **À faire vous-même cette semaine (gratuit, 10 minutes)**
 >
-> Ouvrez votre fiche d'établissement Google, cliquez sur « Modifier le profil », puis sur les horaires. Vérifiez jour par jour l'ouverture et la fermeture, midi et soir, et corrigez si besoin. Faites la même vérification sur baudetmillet.com, pour que les deux affichent les mêmes horaires.
+> Prenez les horaires de votre fiche Google comme référence. Recopiez-les sur baudetmillet.com, puis sur vos fiches PagesJaunes et TripAdvisor (connexion gratuite avec votre adresse e-mail professionnelle). Comptez 10 minutes par site.
 >
 > **La suite**
 >
@@ -89,7 +89,7 @@
 
 **Checklist de vérification (état au 2026-12-12)**
 
-- [ ] Chiffres Google confirmés : non, tous [À VÉRIFIER SUR GOOGLE MAPS].
+- [x] Note Google (4,5) et bouton Réserver lus directement le 2026-12-12. [ ] Nombre d'avis et chiffres des deux concurrents : encore à relever.
 - [ ] Distances des 2 concurrents mesurées : non.
 - [x] Effet de l'erreur au conditionnel, sans nombre de clients ni d'euros perdus.
 - [x] Action gratuite faisable seul, en 10 minutes, sans outil payant.
@@ -130,7 +130,7 @@
 **[À COMPLÉTER]** : prénom du gérant et décideur actuel ; adresse e-mail professionnelle ; créneaux de l'échange ; prénom et téléphone professionnel du consultant ; services non complets ; ticket du midi ; contenu de baudetmillet.com (module de réservation, horaires).
 
 **Hypothèses**
-- L'absence de réservation en ligne est déduite des extraits de recherche, pas d'une lecture de la fiche ou du site.
+- **Corrigé le 2026-12-12** : la fiche Google affiche bien un bouton Réserver ; l'hypothèse d'absence de réservation en ligne était fausse.
 - Fermeture le dimanche et le lundi : relayé par Arrivalguides et 118712 ; un extrait Petit Futé cite « mardi au jeudi ».
 - Les appels perdus pendant le service sont un effet possible, non mesuré. Le signal « souvent complet » (Le Bonbon, non daté) peut réduire cet effet sur certains services.
 - Les deux concurrents sont décrits comme voisins de la place de Tourny ; leur distance réelle n'est pas mesurée.

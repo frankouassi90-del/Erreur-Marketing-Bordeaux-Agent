@@ -14,10 +14,10 @@
 - Établissement lié : Le Bis by Baud & Millet, Saint-Émilion ; lien juridique [À COMPLÉTER]
 
 ## Situation en ligne (audit du 2026-11-20, relayé)
-- Fiche Google : note, avis, bouton Réserver, photos, publications : [À COMPLÉTER] (absence de réservation en ligne probable)
+- Fiche Google (lue directement le 2026-12-12) : note 4,5 ; nombre d'avis [À COMPLÉTER] (affichage limité) ; boutons « Réserver une table » et « Commander » présents ; site baudetmillet.com ; catégorie « Restaurant français »
 - Autres notes : Restoranking 8,4/10 sur 1 428 avis ; TripAligner 4,1 sur 690 ; Petit Futé 4,7 sur 46 ; Gault&Millau 11/20, Table Gourmande 2026
 - Instagram / Facebook / TikTok : aucun compte officiel trouvé
-- Logiciel de réservation : aucun trouvé ; réservation par téléphone
+- Logiciel de réservation : bouton Réserver actif sur Google (outil sous-jacent [À COMPLÉTER])
 - Site web : baudetmillet.com (non lu)
 
 ## Économie
