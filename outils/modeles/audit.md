@@ -77,7 +77,7 @@ Classés par effet attendu sur vos réservations dans le mois, puis par temps n�
 ### Écart 1 : {{titre court}}
 - **Constat** : {{fait chiffré et sourcé, ex. pas de bouton Réserver ; 2 concurrents sur 3 en ont un}}.
 - **Pourquoi c'est important** : {{conséquence concrète pour le client qui cherche, sans chiffre inventé, ex. un client qui cherche le dimanche soir ne peut pas réserver et choisit un voisin qui le permet}}.
-- **Action** : {{action précise, ex. activer la réservation de votre outil {{nom}} sur la fiche Google, puis tester}}.
+- **Action** : {{action précise, ex. activer la réservation de votre outil sur la fiche Google, puis tester}}.
 - **Temps pour vous** : {{durée}}. **Difficulté** : {{facile / moyenne / technique}}. **Coût** : {{0 € / abonnement de l'outil : montant ou [À COMPLÉTER]}}.
 
 ### Écart 2 : {{titre court}}
@@ -96,14 +96,14 @@ Classés par effet attendu sur vos réservations dans le mois, puis par temps n�
 
 ## 5. Votre plan d'action sur 30 jours
 
-Ce plan est conçu pour être fait seul, environ {{temps par semaine}} par semaine.
+Ce plan est conçu pour être fait seul, environ {{temps par semaine}} par semaine. Les actions ci-dessous sont des exemples à adapter aux 3 écarts.
 
 | Semaine | Action | Écart traité | Temps estimé | Fait ? |
 |---|---|---|---|---|
 | 1 | {{Corriger les informations de la fiche Google : horaires, catégorie, description, téléphone}} | {{n}} | {{30 min}} | [ ] |
 | 1 | {{Répondre aux avis des 90 derniers jours restés sans réponse, en commençant par les négatifs}} | {{n}} | {{ }} | [ ] |
 | 2 | {{Mettre en place le lien ou le bouton de réservation sur la fiche Google, Instagram et le site, puis le tester}} | {{n}} | {{ }} | [ ] |
-| 2 | {{Ajouter {{n}} photos récentes : devanture, intérieur, équipe ou plats, réalisations}} | {{n}} | {{ }} | [ ] |
+| 2 | {{Ajouter n photos récentes : devanture, intérieur, équipe, plats ou réalisations}} | {{n}} | {{ }} | [ ] |
 | 3 | {{Publier 2 actualités sur la fiche Google (offre du moment, nouveauté, horaires des fêtes)}} | {{n}} | {{ }} | [ ] |
 | 3 | {{Demander un avis à chaque client de la semaine, à l'oral ou avec un QR code au comptoir, sans contrepartie}} | {{n}} | {{ }} | [ ] |
 | 4 | {{Mettre à jour la bio Instagram : quartier, lien de réservation}} | {{n}} | {{ }} | [ ] |
@@ -131,13 +131,13 @@ Tout ce plan est faisable seul. Certaines actions reviennent chaque semaine ou c
 
 **Repère, pas une promesse** : avec un ticket moyen de {{ticket}} € HT (chiffre que vous nous avez donné), environ {{arrondi supérieur de 179 / ticket HT}} {{réservations / prestations}} par mois arrivées par le lien suivi représentent le prix de l'abonnement. Nous ne garantissons aucun nombre de réservations : nous nous engageons sur les actions, et le rapport mensuel vous montre ce qui est arrivé par les canaux que nous avons créés, pour que vous jugiez sur pièces.
 
-Le publicité locale, la relance de vos anciens clients et les vidéos ne font pas partie du Starter : elles sont possibles sur devis.
+La publicité locale, la relance de vos anciens clients et les vidéos ne font pas partie du Starter : elles sont possibles sur devis.
 
 ## 7. Annexes : sources
 
 | Donnée | Source (lien ou outil) | Lu directement ou relayé | Date du relevé |
 |---|---|---|---|
-| {{ex. note et avis Google}} | {{lien Google Maps}} | {{lu directement / relayé par …}} | {{date}} |
+| {{ex. note et avis Google}} | {{lien Google Maps}} | {{lu directement / relayé par <source>}} | {{date}} |
 | {{ }} | {{ }} | {{ }} | {{ }} |
 
 Ces relevés sont une photographie à la date indiquée. Les notes, avis et positions sur Google changent chaque jour.
@@ -149,7 +149,7 @@ Ces relevés sont une photographie à la date indiquée. Les notes, avis et posi
 
 ## A. Budget temps (cible 3 h, plafond 4 h 18)
 
-Le plafond vient du plancher de 30 €/h : 129 € HT / 30 €/h = 4,3 h, soit 4 h 18. Au-delà, l'Audit coûte plus qu'il ne rapporte.
+Le plafond vient du plancher de 30 €/h : 129 € HT / 30 €/h = 4,3 h, soit 4 h 18. Au-delà, l'Audit rapporte moins que le plancher.
 
 | Étape | Qui | Temps cible | Temps réel |
 |---|---|---|---|
@@ -163,7 +163,7 @@ Le plafond vient du plancher de 30 €/h : 129 € HT / 30 €/h = 4,3 h, soit 4
 | Trajet si restitution sur place | Humain | 0 min si visio ou téléphone | {{ }} |
 | **Total** | | **2 h 50** | **{{ }}** |
 
-**Point de contrôle à 2 h 30** : si les relevés ne sont pas finis, réduire le périmètre (concurrents limités aux 5 lignes clés du tableau) plutôt que dépasser. Le trajet compte : une restitution sur place à plus de 20 min de trajet aller fait sortir du budget, préférer la visio ou le téléphone, ou grouper avec une autre visite.
+**Point de contrôle à 2 h 30** : si les relevés ne sont pas finis, réduire le périmètre (concurrents limités aux 5 premières lignes du tableau) plutôt que dépasser. Le trajet compte : une restitution sur place à plus de 20 min de trajet aller fait sortir du budget cible ; préférer la visio ou le téléphone, ou grouper avec une autre visite.
 
 ## B. Sources et outils
 
@@ -174,7 +174,7 @@ Le plafond vient du plancher de 30 €/h : 129 € HT / 30 €/h = 4,3 h, soit 4
 | Notes agrégées, concurrents | Mappy, Sluurpy, Restoranking, TheFork (restaurants) | Accessibles en curl par la session principale seulement. Sinon « relayé par » |
 | Instagram, Facebook | instagram.com, application | Abonnés, date des 4 dernières publications, bio |
 | Site | Navigateur du téléphone | Affichage mobile, lien de réservation, mentions légales |
-| Identité de l'entreprise | Contract-Factory (SIREN), annuaire | Utile si devis Starter ; non obligatoire pour l'Audit |
+| Identité de l'entreprise | Contract-Factory (SIREN), annuaire | Utile pour le devis Starter ; non obligatoire pour l'Audit |
 | Données internes au commerce | Questions de la restitution (section D) | Ticket moyen, créneaux creux, outil de réservation : déclaratif, à noter comme tel |
 | Modèles liés | `outils/modeles/rapport-mensuel-starter.md`, `outils/tracage/` | Pour montrer à quoi ressemble le rapport mensuel |
 
@@ -185,7 +185,7 @@ Le plafond vient du plancher de 30 €/h : 129 € HT / 30 €/h = 4,3 h, soit 4
 - [ ] Les chiffres non lus directement portent « relayé par <source> ».
 - [ ] Vérification manuelle de 5 minutes sur Google Maps faite le jour de l'envoi (note, nombre d'avis, bouton Réserver).
 - [ ] Chaque couleur du tableau de bord se justifie par un critère écrit de la grille, et la même grille est appliquée aux concurrents.
-- [ ] Le repère de la partie 6 utilise un ticket déclaré par le client, converti en HT (TVA 10 % restauration sur place, 20 % coiffure), ou il est retiré.
+- [ ] Le repère de la partie 6 utilise un ticket déclaré par le client, converti en HT (TVA 10 % restauration sur place, 20 % coiffure), sinon il est retiré.
 
 **Promesses et conformité**
 - [ ] Aucune phrase du type « vous gagnerez », « vous obtiendrez X réservations », « remonter en tête de Google », « garanti », « satisfait ou remboursé ».
@@ -212,7 +212,7 @@ Le plafond vient du plancher de 30 €/h : 129 € HT / 30 €/h = 4,3 h, soit 4
 | 2 à 6 | Tableau de bord | Les 5 couleurs, en commençant par le point fort. Montrer le critère, pas une opinion. |
 | 6 à 9 | Concurrents | Ouvrir la fiche du concurrent le mieux placé à côté de la sienne : ce qu'il affiche en plus. |
 | 9 à 14 | 3 écarts | Pour chacun : constat, pourquoi, action, temps. Poser les questions ci-dessous. |
-| 14 à 16 | Plan 30 jours | Montrer le tableau. « Si vous faites seulement la semaine 1 et 2, vous aurez traité l'essentiel. » |
+| 14 à 16 | Plan 30 jours | Montrer le tableau. « Si vous faites seulement les semaines 1 et 2, vous aurez traité l'essentiel. » |
 | 16 à 19 | Suite | Partie 6, voir ci-dessous. |
 | 19 à 20 | Conclusion | Une seule prochaine étape datée, quelle que soit la réponse. |
 
@@ -224,18 +224,18 @@ Le plafond vient du plancher de 30 €/h : 129 € HT / 30 €/h = 4,3 h, soit 4
 5. Avez-vous l'accès propriétaire à la fiche Google ?
 
 **Proposition Starter** (sans pression)
-« Ce plan, vous pouvez le faire seul, il est fait pour ça. Ce qui revient chaque semaine, les avis, les publications, la mise à jour de la fiche, c'est ce que nous prenons en charge avec le Starter : 179 € HT par mois, vous validez tout avant publication. À titre de repère, avec votre ticket de {{ticket}} €, environ {{n}} réservations par mois arrivées par notre lien représentent le prix. Je ne peux pas vous promettre un chiffre : ce que je m'engage à faire, ce sont les actions, et chaque mois vous voyez ce qui est arrivé par le lien. Vous préférez essayer seul et qu'on en reparle dans un mois, ou démarrer maintenant ? »
+« Ce plan, vous pouvez le faire seul, il est fait pour ça. Ce qui revient chaque semaine, les avis, les publications, la mise à jour de la fiche, c'est ce que nous prenons en charge avec le Starter : 179 € HT par mois, vous validez tout avant publication. À titre de repère, avec votre ticket de {{ticket}} €, environ {{n}} réservations par mois arrivées par notre lien représentent le prix. Je ne peux pas vous promettre un chiffre : ce à quoi je m'engage, ce sont les actions, et chaque mois vous voyez ce qui est arrivé par le lien. Vous préférez essayer seul et qu'on en reparle dans un mois, ou démarrer maintenant ? »
 
 **Réponse aux 3 objections probables**
 
 1. **« C'est cher, je ne sais pas si ça va rapporter. »**
    « C'est la bonne question. Avec votre ticket de {{ticket}} €, il faut environ {{n}} réservations par mois pour couvrir l'abonnement. Je ne vous garantis pas ce chiffre. Ce que vous aurez, c'est un compte exact chaque mois des réservations arrivées par le lien que nous créons. Au bout de l'engagement, vous décidez sur ces chiffres. »
 2. **« Je vais le faire moi-même. »**
-   « Très bien, le plan est fait pour ça. Je vous propose un point de 10 minutes dans 30 jours pour regarder vos chiffres ensemble. Si vous avez tenu le rythme, vous n'aurez pas besoin de nous. » (Le point à J+30 est le moment naturel de reparler du Starter si le plan n'a pas été suivi. Voir décision sur sa gratuité.)
-3. **« Je ne veux pas m'engager trois mois. »** {{ou « J'ai déjà un neveu ou une agence qui s'en occupe. »}}
+   « Très bien, le plan est fait pour ça. Je vous propose un point de 10 minutes dans 30 jours pour regarder vos chiffres ensemble. Si vous avez tenu le rythme, vous n'aurez pas besoin de nous. » (Le point à J+30 est le moment naturel de reparler du Starter si le plan n'a pas été suivi. Voir la décision sur sa gratuité.)
+3. **« Je ne veux pas m'engager trois mois. »** {{ou « J'ai déjà quelqu'un qui s'en occupe. »}}
    « Trois mois, c'est le temps qu'il faut pour que les avis et les publications aient un effet visible. Après, c'est résiliable chaque mois avec 30 jours de préavis. Et rien n'est publié sans votre accord. » Si quelqu'un s'en occupe déjà : « Gardez-le. Transmettez-lui le plan : les 3 écarts restent valables, quel que soit celui qui les traite. »
 
-**Conclusion** : noter la prochaine étape (date du point à J+30, ou date de démarrage Starter) dans la fiche client.
+**Conclusion** : noter la prochaine étape (date du point à J+30, ou date de démarrage Starter) et la proposer à la session principale pour la fiche client.
 **Rappels juridiques** : pas de signature avant immatriculation. Si le bon de commande Starter est signé hors du local du prestataire, par exemple au commerce, avec un client de 5 salariés ou moins, remettre l'Annexe 2 (rétractation, CGV art. 4.3). Le Starter n'est jamais présenté comme une garantie (CGV art. 3.2 et 8.1).
 
 ## E. Rentabilité (à remplir après la restitution)
@@ -251,8 +251,8 @@ Le plafond vient du plancher de 30 €/h : 129 € HT / 30 €/h = 4,3 h, soit 4
 | Plancher | 30 €/h |
 | Verdict | {{au-dessus / en dessous}} |
 
-Repères : 129 € / 2 h = 64,50 €/h ; / 3 h = 43 €/h ; / 4 h = 32,25 €/h ; / 4 h 18 = 30 €/h.
-Si deux Audits de suite passent sous le plancher : réduire la grille (concurrents) ou revoir le prix. Signaler à la session principale.
+Repères sans coût variable : 129 € / 2 h = 64,50 €/h ; / 3 h = 43 €/h ; / 4 h = 32,25 €/h ; / 4 h 18 = 30 €/h.
+Si deux Audits de suite passent sous le plancher : réduire la grille (concurrents) ou revoir le prix. Le signaler à la session principale.
 
 **(b) Client** (gain probable du Starter s'il est proposé)
 
@@ -273,4 +273,4 @@ Si le commerce déclare être complet sur presque tous les créneaux, ou si le s
 | Starter proposé | {{oui / non, pourquoi}} |
 | Réponse | {{oui / point J+30 / non}} |
 | Prochaine étape et date | {{ }} |
-| Mises à jour à reporter dans la fiche client | {{ticket, créneaux creux, outil de réservation, accès fiche}} |
+| Mises à jour à proposer pour la fiche client | {{ticket, créneaux creux, outil de réservation, accès fiche}} |

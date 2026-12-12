@@ -10,6 +10,8 @@ Registre des réservations tracées d'un client (preuve de valeur pour le rappor
 - À J30 + 10 jours : export définitif joint au bilan (art. 6).
 
 ## `modeles/`
+- `diagnostic.md` : diagnostic gratuit (version DM et version une page), 30 min de production.
+- `audit.md` : Audit 129 € HT (partie client 5 pages, partie interne : budget temps, script de restitution, rentabilité).
 Modèles de l'Analyste, à copier dans `livrables/<client>/A_VALIDER/` puis remplir (champs `{{ }}`, [À COMPLÉTER] si l'information manque).
 
 - `rapport-mensuel-starter.md` : rapport mensuel d'un abonné Starter (CGV art. 8.3).

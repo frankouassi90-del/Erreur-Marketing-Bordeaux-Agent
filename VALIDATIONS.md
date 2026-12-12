@@ -11,6 +11,8 @@
 | A3 | Descriptif exact de l'Audit et du Starter | Reprendre ceux de `offre-et-prix.md` de la base EMB (non importé) | idem |
 | A4 | Engagement Starter | 3 mois puis mensuel, préavis 30 jours (repris de l'ancienne offre, à reconfirmer) | `docs/cgv.md` art. 5 |
 | A5 | Kit de vente et fiches d'appel (réécrits pour l'offre A) | Valider, puis tester sur 5 appels | `livrables/_interne/A_VALIDER/2026-12-03_*` |
+| A7 | Modèle d'Audit (`outils/modeles/audit.md`) | Valider les seuils des feux (note 4,5, 80 % de réponses, 20 photos, publication de moins de 30 jours, 500 m) puis ajuster après 3 Audits ; lien de réservation suivi inclus dans le Starter : oui ; point gratuit de 10 min à J+30 : oui ; déduire 129 € du Starter : non pour l'instant ; restitution en visio par défaut : oui |
+| A8 | Diagnostic Baud et Millet | Relevé Google Maps avant envoi ; remise en main propre du PDF lors d'une visite entre 15 h et 17 h |
 | A6 | Taux plancher et objectif | 30 €/h ; 3 000 € nets/mois, soit environ 24 abonnés Starter | `strategie/offre-et-prix.md` |
 
 ## B. Bloquant avant la première signature

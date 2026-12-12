@@ -7,8 +7,8 @@
 | Étape | Prix | Contenu (à confirmer) | Rôle |
 |---|---|---|---|
 | **Diagnostic** | Gratuit | Constat rapide sur la fiche Google, les avis et 2 ou 3 concurrents proches, envoyé après le mot-clé « DIAGNOSTIC » | Porte d'entrée |
-| **Audit** | 129 € HT | Audit complet : fiche Google, avis, réseaux, concurrents du quartier, 3 écarts prioritaires et plan d'action | Première vente, preuve de sérieux |
-| **Starter** | 179 € HT/mois | Gestion de la fiche Google, réponses aux avis, publications mensuelles, rapport mensuel avec les réservations tracées | Revenu récurrent |
+| **Audit** | 129 € HT | Rapport de 5 pages maximum : synthèse en 5 lignes ; tableau de bord en feux vert, orange, rouge sur critères fixes (fiche Google, avis, réservation en ligne, réseaux, site) ; comparaison avec 3 concurrents proches ; 3 écarts prioritaires (constat, enjeu, action, temps pour le commerçant, difficulté) ; plan d'action 30 jours faisable seul ; ce que le Starter peut prendre en charge ; sources datées. Restitution de 20 min. Production cible 3 h, plafond 4 h 18 (plancher 30 €/h). Modèle : `outils/modeles/audit.md` [à confirmer avec la base EMB] | Première vente, preuve de sérieux |
+| **Starter** | 179 € HT/mois | Prise en charge des actions récurrentes du plan d'audit : mise à jour de la fiche Google, réponses aux avis préparées et validées par le client, 4 publications par mois (fiche Google, Instagram), lien de réservation suivi créé et placé, rapport mensuel avec les réservations tracées (`outils/modeles/rapport-mensuel-starter.md`). Le client fournit photos et informations, valide sous 48 h ouvrées et garde la propriété de ses comptes. Hors Starter : publicité, réactivation, vidéos, création de page (sur devis) [à confirmer avec la base EMB] | Revenu récurrent |
 | **Suivi mensuel** | Sur devis | Starter + publicité locale, réactivation clients, vidéos | Montée en gamme |
 
 - **Aucune garantie de résultat.** Obligation de moyens (CGV art. 8).

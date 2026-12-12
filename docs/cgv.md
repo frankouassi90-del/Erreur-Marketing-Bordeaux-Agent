@@ -29,8 +29,8 @@ Ci-après « le Prestataire ».
 | Offre | Contenu | Durée | Prix |
 |---|---|---|---|
 | **Diagnostic** | Constat rapide sur la fiche Google, les avis et 2 ou 3 concurrents proches | Envoyé sous {{X}} jours | Gratuit, sans engagement |
-| **Audit** | Audit complet : fiche Google, avis, réseaux sociaux, concurrents du quartier, 3 écarts prioritaires et plan d'action [descriptif à confirmer] | Rapport + 1 rendez-vous de restitution | 129 € HT |
-| **Abonnement Starter** | Gestion de la fiche Google, réponses aux avis, {{4}} publications par mois, rapport mensuel avec les réservations tracées [descriptif à confirmer] | Mensuel | 179 € HT / mois |
+| **Audit** | Rapport de 5 pages maximum : tableau de bord (fiche Google, avis, réservation en ligne, réseaux, site), comparaison avec 3 concurrents proches, 3 écarts prioritaires et plan d'action sur 30 jours [descriptif à confirmer] | Rapport + 1 rendez-vous de restitution | 129 € HT |
+| **Abonnement Starter** | Mise à jour de la fiche Google, réponses aux avis validées par le Client, 4 publications par mois, lien de réservation suivi, rapport mensuel avec les réservations tracées [descriptif à confirmer] | Mensuel | 179 € HT / mois |
 | **Suivi mensuel** | Starter + options selon besoin (publicité locale, réactivation des clients, vidéos) | Mensuel | Sur devis |
 | **Options** | Shooting photo, montage vidéo supplémentaire, création de site ou page de réservation | À l'unité | Sur devis |
 
